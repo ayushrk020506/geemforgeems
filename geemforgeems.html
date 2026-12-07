@@ -1,0 +1,1989 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>geemforgeems | AI Lab Programs</title><style>:root{--bg:#fff;--surf:#f7f9fa;--surf2:#eef2f4;--text:#273239;--mut:#5f6c75;--bd:#dfe5e9;--g:#2f8d46;--gd:#277a3b;--gs:#e7f5ea;--code:#f4f6f7;--cut:#c7ced3;--warn:#b3261e;--ws:#fdecea;--key:#8a6100;--ks:#fff6dc;--top:56px;--side:290px;--font:"Source Sans Pro","Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;--mono:"Cascadia Code",Consolas,Menlo,monospace}
+:root[data-theme=dark]{--bg:#1b1f23;--surf:#22272c;--surf2:#2a3036;--text:#e6eaec;--mut:#9aa6ae;--bd:#343c43;--g:#46c36a;--gd:#6ddb8b;--gs:#183324;--code:#14181b;--cut:#59636b;--warn:#ff8a80;--ws:#3a1d1b;--key:#f2c14e;--ks:#33290f}
+*{box-sizing:border-box}html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 var(--font)}
+a{color:var(--g);text-decoration:none}
+.top{position:fixed;inset:0 0 auto 0;height:var(--top);display:flex;align-items:center;gap:12px;padding:0 14px;background:var(--bg);border-bottom:2px solid var(--g);z-index:20}
+.top button{background:none;border:1px solid var(--bd);color:var(--text);border-radius:6px;width:36px;height:36px;font-size:18px;cursor:pointer}
+.brand{color:var(--text);font-size:19px;font-weight:700;white-space:nowrap}.brand b{color:#fff;background:var(--g);border-radius:5px;padding:1px 7px;margin-right:6px}
+#q{flex:1;max-width:380px;margin-left:auto;height:36px;border:1px solid var(--bd);border-radius:6px;padding:0 12px;background:var(--surf);color:var(--text);font:inherit}
+#mb{display:none}
+.side{position:fixed;top:var(--top);bottom:0;left:0;width:var(--side);overflow:auto;padding:12px 10px 40px;background:var(--surf);border-right:1px solid var(--bd);z-index:15}
+.ng{margin:16px 8px 4px;font-weight:700;color:var(--gd);font-size:14px}
+.side a{display:flex;gap:10px;align-items:center;padding:7px 10px;border-radius:6px;color:var(--text);font-size:15px;line-height:1.3}
+.side a:hover{background:var(--surf2)}.side a.on{background:var(--gs);color:var(--gd);font-weight:700;box-shadow:inset 3px 0 var(--g)}
+.n{flex:none;width:24px;height:24px;border-radius:50%;background:var(--g);color:#fff;font-size:12px;font-weight:700;display:grid;place-items:center}
+main{margin-left:var(--side);padding:calc(var(--top) + 26px) 32px 70px;max-width:calc(var(--side) + 960px)}
+.view[hidden],.var[hidden]{display:none}
+.hero{border-left:5px solid var(--g);padding:2px 0 2px 16px;margin-bottom:18px}.hero small{color:var(--gd);font-weight:600}
+h1{margin:2px 0 4px;font-size:30px;line-height:1.2}.hero p{margin:0;color:var(--mut)}
+h3{font-size:20px;margin:18px 0 8px}h4{font-size:16.5px;margin:20px 0 6px;color:var(--gd)}
+.tabs,.pills{display:flex;gap:4px;flex-wrap:wrap}.tabs{border-bottom:2px solid var(--bd);margin:10px 0 4px}
+.tabs button{background:none;border:0;border-bottom:3px solid transparent;margin-bottom:-2px;padding:9px 18px;font:inherit;font-weight:600;color:var(--mut);cursor:pointer}
+.tabs button.on{color:var(--gd);border-color:var(--g)}
+.pills{margin:6px 0 4px}.pills button{border:1px solid var(--bd);background:var(--surf);color:var(--text);border-radius:999px;padding:5px 15px;font:inherit;cursor:pointer}
+.pills button.on{background:var(--g);border-color:var(--g);color:#fff}
+.pane{display:none}.pane.on{display:block}.vnote{color:var(--mut);margin:8px 0 0;font-size:15px}
+pre{margin:0;font:13.5px/1.55 var(--mono);overflow:auto}
+.algo{background:var(--gs);border-left:4px solid var(--g);border-radius:6px;padding:14px 16px}
+.codewrap{position:relative;background:var(--code);border:1px solid var(--bd);border-radius:8px}.code{padding:14px 16px;max-height:640px}
+.cp{position:absolute;top:8px;right:10px;z-index:2;border:1px solid var(--bd);background:var(--bg);color:var(--text);border-radius:6px;padding:3px 10px;cursor:pointer;font:13px var(--font)}
+.tbl{overflow-x:auto;margin:10px 0}table{border-collapse:collapse;width:100%;font-size:15px}th,td{border:1px solid var(--bd);padding:6px 10px;text-align:left;vertical-align:top}th{background:var(--g);color:#fff;font-weight:600}tr:nth-child(even) td{background:var(--surf)}table.c td,table.c th{text-align:center}
+.box{border-radius:8px;padding:10px 14px;margin:14px 0;border-left:4px solid}.box p,.box ul{margin:4px 0}.bt{display:block;margin-bottom:2px}
+.box.tip{background:var(--gs);border-color:var(--g)}.box.key{background:var(--ks);border-color:var(--key)}.box.warn{background:var(--ws);border-color:var(--warn)}
+.st li{margin:4px 0}code{font-family:var(--mono);font-size:.88em;background:var(--surf2);padding:1px 5px;border-radius:4px}.ok{color:var(--g)}
+.bd{display:inline-grid;grid-template-columns:repeat(3,1fr);border:2px solid var(--text);background:var(--bg);vertical-align:top}.bd i{font-style:normal;width:34px;height:34px;display:grid;place-items:center;border:1px solid var(--bd);font:600 16px var(--mono)}
+.bd.sm i{width:22px;height:22px;font-size:12px}.bd.q4{grid-template-columns:repeat(4,1fr)}.bd.q4 i{width:34px;height:34px;color:var(--g);font-size:20px}
+.bd.tile i{width:38px;height:38px;border-color:var(--text)}.bd.tile.sm i{width:24px;height:24px;font-size:12px}
+.row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:10px 0}.ar{color:var(--mut);font-size:14px}
+.astep{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:10px 0;border-top:1px dashed var(--bd)}.ag{width:78px;font-weight:700;color:var(--gd)}.am{font-size:14.5px}
+.sibs{display:flex;gap:10px;opacity:.65}.sib{text-align:center}.sib small{display:block;color:var(--warn)}
+.tt{overflow-x:auto;display:flex;align-items:flex-start;gap:26px;padding:6px 0 14px}.tcols,.tk{display:flex;gap:16px}.tb{display:flex;flex-direction:column;align-items:center;gap:4px}.tn{display:flex;flex-direction:column;align-items:center;gap:3px}.tl{font-size:13px;color:var(--mut);text-align:center}.tk{align-items:flex-start}
+.bdg{font-size:12px;font-weight:600;border-radius:999px;padding:1px 9px;white-space:nowrap}.bdg.w{background:var(--gs);color:var(--gd)}.bdg.l{background:var(--ws);color:var(--warn)}.bdg.d{background:var(--surf2);color:var(--mut)}
+.dag{display:flex;flex-direction:column;gap:10px;margin:14px 0}.dl{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}.dl span{border:2px solid var(--g);border-radius:6px;padding:3px 10px;font-size:14px;background:var(--surf)}.dl span.g{background:var(--g);color:#fff}
+.scroll{overflow-x:auto}.svg{width:100%;max-width:760px;height:auto}.svg.wide{min-width:900px;max-width:none}
+.svg line{stroke:var(--text);stroke-width:1.6}.svg line.pth{stroke:var(--g);stroke-width:3}.svg line.cut{stroke:var(--cut);stroke-dasharray:5 4}
+.svg .nd{fill:var(--bg);stroke:var(--text);stroke-width:1.6}.svg .nd.g{fill:var(--g);stroke:var(--g)}.svg .mx{fill:var(--gs)}.svg .lf{fill:var(--ks);stroke:var(--key)}
+.svg text{text-anchor:middle;fill:var(--text);font:600 13px var(--font)}.svg text.ab{font-size:10px;font-weight:400;fill:var(--mut)}.svg text.lv{text-anchor:start;font-size:11px;fill:var(--mut)}.svg .nd.g+text{fill:#fff}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin-top:16px}.card{display:flex;flex-direction:column;gap:3px;padding:12px 14px;border:1px solid var(--bd);border-radius:8px;background:var(--surf);color:var(--text)}.card:hover{border-color:var(--g)}.card small{color:var(--mut)}
+.scrim{display:none}
+@media(max-width:900px){#mb{display:block}.side{transform:translateX(-100%);transition:transform .2s}.side.open{transform:none;box-shadow:0 0 30px rgba(0,0,0,.3)}.scrim.open{display:block;position:fixed;inset:var(--top) 0 0 0;background:rgba(0,0,0,.35);z-index:14}main{margin:0;padding:calc(var(--top) + 18px) 14px 60px}#q{max-width:none}.brand{font-size:16px}h1{font-size:25px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+:focus-visible{outline:2px solid var(--g);outline-offset:2px}
+
+/* Geemforgeems identity + notebook-style, analog tracing */
+.brand b.gfg-mark{display:inline-flex;align-items:center;justify-content:center;gap:0;width:36px;height:36px;border-radius:50%;padding:0;margin-right:7px;background:#2f8d46;color:#fff;font-size:17px;font-weight:900;letter-spacing:-2px;border:2px solid #b9e2c3;box-shadow:0 0 0 2px #2f8d46}
+.brand .gfg-mark small{font-size:10px;font-weight:800;letter-spacing:0;margin:0 1px;color:#fff}
+.hero small{letter-spacing:.04em}
+.pane[data-t="trace"],.pane[data-t="trace"] *{--trace-ink:#245b9a}
+.pane[data-t="trace"] h3{display:flex;align-items:center;gap:9px}
+.pane[data-t="trace"] h3:after{content:"FIELD TRACE";font-size:10px;letter-spacing:.13em;color:var(--mut);font-weight:700;border:1px solid var(--bd);border-radius:99px;padding:2px 8px}
+.pane[data-t="trace"] .bd{border:2px solid #245b9a;box-shadow:2px 2px 0 rgba(36,91,154,.12);transform:rotate(-.35deg)}
+.pane[data-t="trace"] .bd i{border-color:rgba(36,91,154,.36);color:var(--trace-ink);font-family:"Segoe UI",system-ui,sans-serif;font-weight:700}
+.pane[data-t="trace"] .tl{color:var(--trace-ink);font-weight:600}
+.pane[data-t="trace"] .tb,.pane[data-t="trace"] .tn{position:relative}
+.pane[data-t="trace"] .ar{color:#245b9a;font-size:18px;font-weight:800;line-height:1.1}
+.pane[data-t="trace"] .tt{padding:16px 12px 24px;background:repeating-linear-gradient(to bottom,transparent 0,transparent 31px,rgba(36,91,154,.075) 32px);border:1px solid var(--bd);border-radius:12px}
+.pane[data-t="trace"] .tt .tb{padding:7px 10px;background:rgba(255,255,255,.65);border-radius:7px}
+:root[data-theme=dark] .pane[data-t="trace"] .tt .tb{background:rgba(28,34,39,.75)}
+.pane[data-t="trace"] .bdg{border:1px solid currentColor;border-radius:4px}
+.pane[data-t="trace"] .row{padding:12px;border:1px dashed rgba(36,91,154,.4);border-radius:10px;background:repeating-linear-gradient(to bottom,transparent 0,transparent 29px,rgba(36,91,154,.05) 30px)}
+.pane[data-t="trace"] .row .ar{font-size:24px}
+.pane[data-t="trace"] .dag .dl span{border-radius:3px;box-shadow:2px 2px 0 rgba(36,91,154,.12);border-color:#245b9a;color:#245b9a;background:var(--bg)}
+.pane[data-t="trace"] .dag .dl span.g{background:#2f8d46;color:#fff;border-color:#2f8d46}
+.trace-caption{margin:6px 0 14px;color:var(--mut);font-size:13px}
+.trace-legend{display:flex;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--mut);margin:10px 0}
+.trace-legend span{display:inline-flex;align-items:center;gap:5px}
+.trace-legend i{display:inline-block;width:20px;height:3px;background:#245b9a}
+.trace-legend i.alt{background:#9aa6ae;border-top:1px dashed #9aa6ae}
+.trace-legend i.goal{background:#2f8d46}
+@media(max-width:650px){.pane[data-t="trace"] .tt{gap:12px;padding:8px}.pane[data-t="trace"] .tt .tb{padding:5px}.pane[data-t="trace"] .bd i{width:28px;height:28px}.pane[data-t="trace"] .bd.sm i{width:20px;height:20px}}
+</style></head><body><header class="top"><button aria-label="Menu" id="mb">☰</button><a class="brand" href="#home"><b aria-label="geemforgeems mark" class="gfg-mark"><span>G</span><small>f</small><span>G</span></b> geemforgeems</a><input aria-label="Search programs" id="q" placeholder="Search programs…" type="search"/><button aria-label="Toggle dark mode" id="th">☾</button></header><nav class="side" id="side"><a data-id="home" href="#home"><span class="n">⌂</span>Home</a><div class="ng">Agents and games</div><a data-id="p1" href="#p1"><span class="n">1</span>Tic Tac Toe</a><a data-id="p2" href="#p2"><span class="n">2</span>Vacuum Cleaner Agent</a><div class="ng">Uninformed and informed search</div><a data-id="p3" href="#p3"><span class="n">3</span>8-Puzzle — DFS</a><a data-id="p4" href="#p4"><span class="n">4</span>8-Puzzle — A* Search</a><a data-id="p5" href="#p5"><span class="n">5</span>IDDFS — Iterative Deepening</a><div class="ng">Local search</div><a data-id="p6" href="#p6"><span class="n">6</span>Hill Climbing — 4-Queens</a><a data-id="p7" href="#p7"><span class="n">7</span>Simulated Annealing — 8-Queens</a><div class="ng">Knowledge and logic</div><a data-id="p8" href="#p8"><span class="n">8</span>Truth-Table Entailment</a><a data-id="p9" href="#p9"><span class="n">9</span>Unification in FOL</a><a data-id="p10" href="#p10"><span class="n">10</span>Forward Reasoning</a><a data-id="p11" href="#p11"><span class="n">11</span>Resolution Proof</a><div class="ng">Adversarial search</div><a data-id="p12" href="#p12"><span class="n">12</span>Alpha-Beta Pruning</a></nav><div class="scrim" id="sc"></div><main><section class="view" id="home"><div class="hero"><small>Geekforgeeks-inspired · AI learning hub</small><h1>geemforgeems</h1><p>Ayush R Kallingal · 1WN24CS057</p></div><p>Explore the AI lab collection. Each topic includes its <b>algorithm</b>, a branch-by-branch <b>tracing</b> and the full <b>code</b>.</p><div class="cards"><a class="card" href="#p1"><span class="n">1</span><b>Tic Tac Toe</b><small>Game playing</small></a><a class="card" href="#p2"><span class="n">2</span><b>Vacuum Cleaner Agent</b><small>Agent types</small></a><a class="card" href="#p3"><span class="n">3</span><b>8-Puzzle — DFS</b><small>Uninformed search</small></a><a class="card" href="#p4"><span class="n">4</span><b>8-Puzzle — A* Search</b><small>Informed search</small></a><a class="card" href="#p5"><span class="n">5</span><b>IDDFS — Iterative Deepening</b><small>Uninformed search</small></a><a class="card" href="#p6"><span class="n">6</span><b>Hill Climbing — 4-Queens</b><small>Local search</small></a><a class="card" href="#p7"><span class="n">7</span><b>Simulated Annealing — 8-Queens</b><small>Local search</small></a><a class="card" href="#p8"><span class="n">8</span><b>Truth-Table Entailment</b><small>Propositional logic</small></a><a class="card" href="#p9"><span class="n">9</span><b>Unification in FOL</b><small>First-order logic</small></a><a class="card" href="#p10"><span class="n">10</span><b>Forward Reasoning</b><small>First-order logic</small></a><a class="card" href="#p11"><span class="n">11</span><b>Resolution Proof</b><small>First-order logic</small></a><a class="card" href="#p12"><span class="n">12</span><b>Alpha-Beta Pruning</b><small>Adversarial search</small></a></div></section><section class="view" hidden="" id="p1"><div class="hero"><small>Program 1 · Game playing</small><h1>Tic Tac Toe</h1></div><div class="tabs"><button class="on" data-t="algo">Algorithm</button><button data-t="trace">Tracing</button><button data-t="code">Code</button></div><div class="var" data-v="0"><div class="pane on" data-t="algo"><h3>Algorithm</h3><pre class="algo">FUNCTION CHECK_WIN(matrix)
+    IF any row, column or diagonal has the same symbol
+        RETURN WIN
+    RETURN FALSE
+
+FUNCTION TIC_TAC_TOE(matrix)
+    path_cost = 0
+    WHILE matrix is not full
+        AI fills 'X'
+        path_cost = path_cost + 1
+        IF CHECK_WIN(matrix)
+            PRINT "Robot wins"
+            RETURN path_cost
+        Human fills 'O'
+        path_cost = path_cost + 1
+        IF CHECK_WIN(matrix)
+            PRINT "Human wins"
+            RETURN path_cost
+    PRINT "DRAW"
+    RETURN path_cost
+END</pre></div><div class="pane" data-t="trace"><h3>Tracing</h3><div class="trace-legend">↙  ↘  Each curved branch is a legal next move; terminal boards are marked with winner and path cost.</div><p class="trace-caption">Branch map follows the handwritten trace on PDF p. 2: every AI move from the root is a separate branch, then the Human responses and next AI placements are shown until terminal boards.</p><p>Positions are numbered 1–9 row by row. <b>X = AI</b>, <b>O = Human</b>. Start board (pc = 0) with empty cells 2, 5 and 6; each level is one more move, so <code>path_cost</code> grows by 1 per move.</p><div class="tt"><div class="tb"><div class="bd"><i class="">O</i><i class=""> </i><i class="">X</i><i class="">X</i><i class=""> </i><i class=""> </i><i class="">X</i><i class="">O</i><i class="">O</i></div><div class="tl">start · path_cost = 0</div><div class="ar">fill ‘X’ in each empty cell ↓</div></div><div class="tcols"><div class="tb"><div class="tn"><div class="tl">X → 2</div><div class="bd sm"><i class="">O</i><i class="">X</i><i class="">X</i><i class="">X</i><i class=""> </i><i class=""> </i><i class="">X</i><i class="">O</i><i class="">O</i></div></div><div class="ar">↓</div><div class="tk"><div class="tn"><div class="tl">O → 5</div><div class="bd sm"><i class="">O</i><i class="">X</i><i class="">X</i><i class="">X</i><i class="">O</i><i class=""> </i><i class="">X</i><i class="">O</i><i class="">O</i></div><div class="bdg l">O wins · path_cost = 2</div></div><div class="tb"><div class="tn"><div class="tl">O → 6</div><div class="bd sm"><i class="">O</i><i class="">X</i><i class="">X</i><i class="">X</i><i class=""> </i><i class="">O</i><i class="">X</i><i class="">O</i><i class="">O</i></div></div><div class="ar">↓</div><div class="tn"><div class="tl">X → 5</div><div class="bd sm"><i class="">O</i><i class="">X</i><i class="">X</i><i class="">X</i><i class="">X</i><i class="">O</i><i class="">X</i><i class="">O</i><i class="">O</i></div><div class="bdg w">X wins · path_cost = 3</div></div></div></div></div><div class="tb"><div class="tn"><div class="tl">X → 5</div><div class="bd sm"><i class="">O</i><i class=""> </i><i class="">X</i><i class="">X</i><i class="">X</i><i class=""> </i><i class="">X</i><i class="">O</i><i class="">O</i></div><div class="bdg w">X wins · path_cost = 1</div></div></div><div class="tb"><div class="tn"><div class="tl">X → 6</div><div class="bd sm"><i class="">O</i><i class=""> </i><i class="">X</i><i class="">X</i><i class=""> </i><i class="">X</i><i class="">X</i><i class="">O</i><i class="">O</i></div></div><div class="ar">↓</div><div class="tk"><div class="tb"><div class="tn"><div class="tl">O → 2</div><div class="bd sm"><i class="">O</i><i class="">O</i><i class="">X</i><i class="">X</i><i class=""> </i><i class="">X</i><i class="">X</i><i class="">O</i><i class="">O</i></div></div><div class="ar">↓</div><div class="tn"><div class="tl">X → 5</div><div class="bd sm"><i class="">O</i><i class="">O</i><i class="">X</i><i class="">X</i><i class="">X</i><i class="">X</i><i class="">X</i><i class="">O</i><i class="">O</i></div><div class="bdg w">X wins · path_cost = 3</div></div></div><div class="tn"><div class="tl">O → 5</div><div class="bd sm"><i class="">O</i><i class=""> </i><i class="">X</i><i class="">X</i><i class="">O</i><i class="">X</i><i class="">X</i><i class="">O</i><i class="">O</i></div><div class="bdg l">O wins · path_cost = 2</div></div></div></div></div></div><div class="box key"><b class="bt">Reading the tree</b><ul><li>Branch <b>X → 5</b> completes the diagonal 3–5–7, so the AI wins in one move (path_cost = 1).</li><li>X → 2 then O → 5, and X → 6 then O → 5, give O the main diagonal (O wins, path_cost = 2).</li><li>The remaining branches end with the AI’s third move and <b>path_cost = 3</b>.</li></ul></div></div><div class="pane" data-t="code"><h3>Code</h3><div class="codewrap"><button class="cp">Copy</button><pre class="code"><code>print("Ayush R Kallingal\n1WN24CS057")
+board = [
+    "O", " ", "X",
+    "X", " ", " ",
+    "X", "O", "O"
+]
+
+cost = 0
+
+def display_board():
+    print()
+    print(board[0], "|", board[1], "|", board[2])
+    print("--+---+--")
+    print(board[3], "|", board[4], "|", board[5])
+    print("--+---+--")
+    print(board[6], "|", board[7], "|", board[8])
+    print()
+
+def check_winner(player):
+    win = [
+        (0,1,2), (3,4,5), (6,7,8),
+        (0,3,6), (1,4,7), (2,5,8),
+        (0,4,8), (2,4,6)
+    ]
+
+    for a, b, c in win:
+        if board[a] == player and board[b] == player and board[c] == player:
+            return True
+
+    return False
+
+def board_full():
+    return " " not in board
+
+def robot_move():
+    global cost
+
+    for i in range(9):
+        if board[i] == " ":
+            board[i] = "X"
+            cost += 1
+            print("Robot placed X at position", i + 1)
+            print("Path Cost:", cost)
+            return
+
+display_board()
+
+while True:
+
+    robot_move()
+    display_board()
+
+    if check_winner("X"):
+        print("Robot Wins!")
+        print("Final Path Cost:", cost)
+        break
+
+    if board_full():
+        print("Draw!")
+        print("Final Path Cost:", cost)
+        break
+
+    position = int(input("Enter your position for O (1-9): ")) - 1
+
+    if position &lt; 0 or position &gt; 8 or board[position] != " ":
+        print("Invalid position")
+        continue
+    
+    board[position] = "O"
+    cost += 1
+
+    display_board()
+
+    if check_winner("O"):
+        print("User Wins!")
+        print("Final Path Cost:", cost)
+        break
+
+    if board_full():
+        print("Draw!")
+        print("Final Path Cost:", cost)
+        break</code></pre></div></div></div></section><section class="view" hidden="" id="p2"><div class="hero"><small>Program 2 · Agent types</small><h1>Vacuum Cleaner Agent</h1></div><div class="pills"><button class="on" data-v="0">Simple reflex</button><button class="" data-v="1">Model-based</button><button class="" data-v="2">Goal-based</button><button class="" data-v="3">Utility-based</button></div><div class="tabs"><button class="on" data-t="algo">Algorithm</button><button data-t="trace">Tracing</button><button data-t="code">Code</button></div><div class="var" data-v="0"><p class="vnote">The action depends only on the current percept (loc, status). No memory.</p><div class="pane on" data-t="algo"><h3>Algorithm</h3><pre class="algo">function VACUUM-AGENT(loc, status)
+    if status = Dirty then RETURN Suck
+    else if loc = A then RETURN Right
+    else if loc = B then RETURN Left
+END</pre></div><div class="pane" data-t="trace"><h3>Tracing</h3><p>Start: vacuum in room A, both rooms dirty.</p><div class="tbl"><table class=""><tr><th>Step</th><th>Percept (loc, status)</th><th>World state</th><th>Action</th></tr><tr><td>1</td><td>(A, Dirty)</td><td>{Loc(A), Dirty(A), Dirty(B)}</td><td>Suck</td></tr><tr><td>2</td><td>(A, Clean)</td><td>{Loc(A), Clean(A), Dirty(B)}</td><td>Right</td></tr><tr><td>3</td><td>(B, Dirty)</td><td>{Loc(B), Clean(A), Dirty(B)}</td><td>Suck</td></tr><tr><td>4</td><td>(B, Clean)</td><td>{Loc(B), Clean(A), Clean(B)}</td><td><b>Left</b></td></tr></table></div></div><div class="pane" data-t="code"><h3>Code</h3><div class="codewrap"><button class="cp">Copy</button><pre class="code"><code>print("Ayush R Kallingal\n1WN24CS057")
+room = {
+    'A': input("Enter status of Room A (Clean/Dirty): "),
+    'B': input("Enter status of Room B (Clean/Dirty): ")
+}
+
+position = input("Enter vacuum position (A/B): ")
+
+while room['A'] == 'Dirty' or room['B'] == 'Dirty':
+
+    print("\nVacuum is in Room", position)
+
+    if room[position] == 'Dirty':
+        print("Room is Dirty")
+        print("Sucking dirt...")
+        room[position] = 'Clean'
+
+    else:
+        print("Room is Clean")
+
+        if position == 'A':
+            print("Moving Right")
+            position = 'B'
+        else:
+            print("Moving Left")
+            position = 'A'
+
+print("\nBoth rooms are clean!")</code></pre></div></div></div><div class="var" data-v="1" hidden=""><p class="vnote">The agent keeps an internal state (what it has seen in each room) and updates it with every percept.</p><div class="pane on" data-t="algo"><h3>Algorithm</h3><pre class="algo">function MODEL-BASED-VACUUM-AGENT(loc, status)
+    state = UPDATE-STATE(state, loc, status)
+    if status = Dirty then action = suck
+    else if loc = A then action = right
+    else if loc = B then action = left
+    return action
+END</pre></div><div class="pane" data-t="trace"><h3>Tracing</h3><p>Start: vacuum in room A, both rooms dirty.</p><div class="tbl"><table class=""><tr><th>Step</th><th>Percept (loc, status)</th><th>World state</th><th>Action</th></tr><tr><td>1</td><td>(A, Dirty)</td><td>{Loc(A), Dirty(A), Dirty(B)}</td><td>Suck</td></tr><tr><td>2</td><td>(A, Clean)</td><td>{Loc(A), Clean(A), Dirty(B)}</td><td>Right</td></tr><tr><td>3</td><td>(B, Dirty)</td><td>{Loc(B), Clean(A), Dirty(B)}</td><td>Suck</td></tr><tr><td>4</td><td>(B, Clean)</td><td>{Loc(B), Clean(A), Clean(B)}</td><td><b>Left</b></td></tr></table></div></div><div class="pane" data-t="code"><h3>Code</h3><div class="codewrap"><button class="cp">Copy</button><pre class="code"><code>print("Ayush R Kallingal\n1WN24CS057")
+room = {
+    'A': input("Enter status of Room A (Clean/Dirty): "),
+    'B': input("Enter status of Room B (Clean/Dirty): ")
+}
+position = input("Enter vacuum position (A/B): ")
+
+model = {'A': None, 'B': None}          # agent's internal model of the world
+
+while room['A'] == 'Dirty' or room['B'] == 'Dirty':
+    print("\nVacuum is in Room", position)
+    model[position] = room[position]    # UPDATE-STATE(state, loc, status)
+    print("Model of the world:", model)
+
+    if room[position] == 'Dirty':
+        print("Room is Dirty")
+        print("Sucking dirt...")
+        room[position] = 'Clean'
+        model[position] = 'Clean'
+    elif position == 'A':
+        print("Room is Clean")
+        print("Moving Right")
+        position = 'B'
+    else:
+        print("Room is Clean")
+        print("Moving Left")
+        position = 'A'
+
+print("\nBoth rooms are clean!")</code></pre></div></div></div><div class="var" data-v="2" hidden=""><p class="vnote">The goal is tested first, so the agent stops once both rooms are clean. (In the notebook the goal test is the last line; it is checked first here so that Stop can actually be reached.)</p><div class="pane on" data-t="algo"><h3>Algorithm</h3><pre class="algo">function GOAL-BASED-VACUUM-AGENT(loc, status)
+    goal = Both rooms are clean
+    if goal achieved then return Stop
+    else if status = dirty then return suck
+    else if loc = A then return Right
+    else if loc = B then return Left
+END</pre></div><div class="pane" data-t="trace"><h3>Tracing</h3><p>Start: vacuum in room A, both rooms dirty.</p><div class="tbl"><table class=""><tr><th>Step</th><th>Percept (loc, status)</th><th>World state</th><th>Action</th></tr><tr><td>1</td><td>(A, Dirty)</td><td>{Loc(A), Dirty(A), Dirty(B)}</td><td>Suck</td></tr><tr><td>2</td><td>(A, Clean)</td><td>{Loc(A), Clean(A), Dirty(B)}</td><td>Right</td></tr><tr><td>3</td><td>(B, Dirty)</td><td>{Loc(B), Clean(A), Dirty(B)}</td><td>Suck</td></tr><tr><td>4</td><td>(B, Clean)</td><td>{Loc(B), Clean(A), Clean(B)}</td><td><b>Stop</b></td></tr></table></div><p>Step 4: the goal “both rooms clean” holds, so the agent returns Stop instead of moving.</p></div><div class="pane" data-t="code"><h3>Code</h3><div class="codewrap"><button class="cp">Copy</button><pre class="code"><code>print("Ayush R Kallingal\n1WN24CS057")
+room = {
+    'A': input("Enter status of Room A (Clean/Dirty): "),
+    'B': input("Enter status of Room B (Clean/Dirty): ")
+}
+position = input("Enter vacuum position (A/B): ")
+
+def goal_achieved():
+    return room['A'] == 'Clean' and room['B'] == 'Clean'
+
+while True:
+    print("\nVacuum is in Room", position)
+
+    if goal_achieved():
+        print("Goal (both rooms clean) achieved")
+        print("Action: Stop")
+        break
+
+    if room[position] == 'Dirty':
+        print("Room is Dirty")
+        print("Sucking dirt...")
+        room[position] = 'Clean'
+    elif position == 'A':
+        print("Room is Clean")
+        print("Moving Right")
+        position = 'B'
+    else:
+        print("Room is Clean")
+        print("Moving Left")
+        position = 'A'
+
+print("\nBoth rooms are clean!")</code></pre></div></div></div><div class="var" data-v="3" hidden=""><p class="vnote">Utilities used in the code: Suck on dirt +10, move towards a dirty room +2, useless move/suck −1, Stop −10 while dirt remains (0 when clean).</p><div class="pane on" data-t="algo"><h3>Algorithm</h3><pre class="algo">function UTILITY-BASED-VACUUM-AGENT(loc, status)
+    actions = {Suck, Left, Right, Stop}
+    Calculate utility of each action
+    return action with maximum utility
+END</pre></div><div class="pane" data-t="trace"><h3>Tracing</h3><p>Start: vacuum in room A, both rooms dirty.</p><div class="tbl"><table class=""><tr><th>Step</th><th>Percept (loc, status)</th><th>World state</th><th>Action</th></tr><tr><td>1</td><td>(A, Dirty)</td><td>{Loc(A), Dirty(A), Dirty(B)}</td><td>Suck</td></tr><tr><td>2</td><td>(A, Clean)</td><td>{Loc(A), Clean(A), Dirty(B)}</td><td>Right</td></tr><tr><td>3</td><td>(B, Dirty)</td><td>{Loc(B), Clean(A), Dirty(B)}</td><td>Suck</td></tr><tr><td>4</td><td>(B, Clean)</td><td>{Loc(B), Clean(A), Clean(B)}</td><td><b>Stop</b></td></tr></table></div><h4>Utilities at step 1</h4><div class="tbl"><table class=""><tr><th>Suck</th><th>Left</th><th>Right</th><th>Stop</th></tr><tr><td><b>+10</b></td><td>−1</td><td>−1</td><td>−10</td></tr></table></div><p>Maximum utility → Suck.</p></div><div class="pane" data-t="code"><h3>Code</h3><div class="codewrap"><button class="cp">Copy</button><pre class="code"><code>print("Ayush R Kallingal\n1WN24CS057")
+room = {
+    'A': input("Enter status of Room A (Clean/Dirty): "),
+    'B': input("Enter status of Room B (Clean/Dirty): ")
+}
+position = input("Enter vacuum position (A/B): ")
+
+def utility(action):
+    other = 'B' if position == 'A' else 'A'
+    if action == 'Suck':
+        return 10 if room[position] == 'Dirty' else -1
+    if action in ('Left', 'Right'):
+        return 2 if room[other] == 'Dirty' and room[position] == 'Clean' else -1
+    return 0 if room['A'] == 'Clean' and room['B'] == 'Clean' else -10   # Stop
+
+while True:
+    print("\nVacuum is in Room", position)
+    actions = {a: utility(a) for a in ['Suck', 'Left', 'Right', 'Stop']}
+    print("Utilities:", actions)
+    best = max(actions, key=actions.get)          # action with maximum utility
+    print("Best action:", best)
+
+    if best == 'Stop':
+        break
+    if best == 'Suck':
+        room[position] = 'Clean'
+    elif best == 'Right':
+        position = 'B'
+    else:
+        position = 'A'
+
+print("\nBoth rooms are clean!")</code></pre></div></div></div></section><section class="view" hidden="" id="p3"><div class="hero"><small>Program 3 · Uninformed search</small><h1>8-Puzzle — DFS</h1></div><div class="tabs"><button class="on" data-t="algo">Algorithm</button><button data-t="trace">Tracing</button><button data-t="code">Code</button></div><div class="var" data-v="0"><div class="pane on" data-t="algo"><h3>Algorithm</h3><pre class="algo">BEGIN
+    Stack &lt;- [(Start, [], 0)]
+    Visited &lt;- {}
+    nodes_expanded &lt;- 0
+    while stack != empty do
+        (state, path, depth) &lt;- pop(stack)
+        if state in visited:
+            continue
+        add state to visited
+        nodes_expanded &lt;- nodes_expanded + 1
+        if state == goal:
+            return path + [state], nodes_expanded
+        for each next_state in neighbors(state) do
+            if next_state not in visited:
+                push(stack, (next_state, path + [state], depth + 1))
+    RETURN "failure", nodes_expanded
+END</pre></div><div class="pane" data-t="trace"><h3>Tracing</h3><div class="trace-legend">↗  ↘  All three legal first moves are retained as separate branches; the goal path is marked in order.</div><p class="trace-caption">Branch trace follows PDF p. 5: the start state branches into all three legal blank moves (Up, Right, Down); the upper branch continues through the next two states to the goal.</p><p>Start and goal (blank = 0). Neighbours are generated by moving the blank Up, Right and Down; the path that reaches the goal is shown on the top row, the other start-state neighbours stay on the stack.</p><div class="row"><div class="bd tile"><i class="">1</i><i class="">2</i><i class="">3</i><i class=""> </i><i class="">4</i><i class="">6</i><i class="">7</i><i class="">5</i><i class="">8</i></div><span class="ar">start</span><div class="bd tile"><i class="">1</i><i class="">2</i><i class="">3</i><i class="">4</i><i class=""> </i><i class="">6</i><i class="">7</i><i class="">5</i><i class="">8</i></div><span class="ar">②</span><div class="bd tile"><i class="">1</i><i class="">2</i><i class="">3</i><i class="">4</i><i class="">5</i><i class="">6</i><i class="">7</i><i class=""> </i><i class="">8</i></div><span class="ar">③</span><div class="bd tile"><i class="">1</i><i class="">2</i><i class="">3</i><i class="">4</i><i class="">5</i><i class="">6</i><i class="">7</i><i class="">8</i><i class=""> </i></div></div><p><b>Other neighbours of the start state</b> (pushed on the stack, not needed here):</p><div class="row"><div class="bd tile sm"><i class=""> </i><i class="">2</i><i class="">3</i><i class="">1</i><i class="">4</i><i class="">6</i><i class="">7</i><i class="">5</i><i class="">8</i></div><div class="bd tile sm"><i class="">1</i><i class="">2</i><i class="">3</i><i class="">7</i><i class="">4</i><i class="">6</i><i class=""> </i><i class="">5</i><i class="">8</i></div></div><div class="box tip"><b class="bt">Result</b><p>Goal found after 3 moves: <b>path_cost = 3</b>.</p></div></div><div class="pane" data-t="code"><h3>Code</h3><div class="codewrap"><button class="cp">Copy</button><pre class="code"><code>print("Ayush R Kallingal\n1WN24CS057")
+print("Enter initial state (use 0 for blank):")
+initial = tuple(map(int, input().split()))
+
+goal = (1, 2, 3,
+        4, 5, 6,
+        7, 8, 0)
+
+
+def display(state):
+    for i in range(0, 9, 3):
+        print(state[i:i+3])
+    print()
+
+
+def distance(state):
+    total = 0
+
+    for i in range(9):
+        if state[i] != 0:
+            goal_pos = goal.index(state[i])
+
+            r1, c1 = divmod(i, 3)
+            r2, c2 = divmod(goal_pos, 3)
+
+            total += abs(r1 - r2) + abs(c1 - c2)
+
+    return total
+
+
+def generate_moves(state):
+    moves = []
+
+    blank = state.index(0)
+    row, col = divmod(blank, 3)
+
+    if row &gt; 0:
+        new_state = list(state)
+        new_state[blank], new_state[blank - 3] = \
+            new_state[blank - 3], new_state[blank]
+        moves.append(tuple(new_state))
+
+    if row &lt; 2:
+        new_state = list(state)
+        new_state[blank], new_state[blank + 3] = \
+            new_state[blank + 3], new_state[blank]
+        moves.append(tuple(new_state))
+
+    if col &gt; 0:
+        new_state = list(state)
+        new_state[blank], new_state[blank - 1] = \
+            new_state[blank - 1], new_state[blank]
+        moves.append(tuple(new_state))
+
+    if col &lt; 2:
+        new_state = list(state)
+        new_state[blank], new_state[blank + 1] = \
+            new_state[blank + 1], new_state[blank]
+        moves.append(tuple(new_state))
+
+    return moves
+
+
+def dfs(initial, goal):
+
+    stack = [(initial, [initial])]
+
+    visited = set()
+    visited.add(initial)
+
+    while stack:
+
+        state, path = stack.pop()
+
+        if state == goal:
+
+            print("\nSolution found!")
+            print("Path:\n")
+
+            for i, s in enumerate(path):
+                print("Step", i)
+                display(s)
+
+            print("Path Cost:", len(path) - 1)
+            return
+
+        moves = generate_moves(state)
+
+        moves.sort(key=distance, reverse=True)
+
+        for new_state in moves:
+
+            if new_state not in visited:
+
+                stack.append((new_state, path + [new_state]))
+                visited.add(new_state)
+
+    print("No solution")
+
+
+dfs(initial, goal)</code></pre></div></div></div></section><section class="view" hidden="" id="p4"><div class="hero"><small>Program 4 · Informed search</small><h1>8-Puzzle — A* Search</h1></div><div class="tabs"><button class="on" data-t="algo">Algorithm</button><button data-t="trace">Tracing</button><button data-t="code">Code</button></div><div class="var" data-v="0"><div class="pane on" data-t="algo"><h3>Algorithm</h3><pre class="algo">BEGIN
+    A*(initial, goal)
+    OPEN &lt;- {initial}
+    CLOSED &lt;- {}
+    g(initial) &lt;- 0
+    h(initial) &lt;- number of misplaced tiles
+    f(initial) &lt;- g(initial) + h(initial)
+    WHILE OPEN is not empty:
+        current &lt;- node in OPEN with minimum f(n)
+        if current = goal
+            return g(current)
+        remove current from OPEN
+        add current to CLOSED
+        generate all possible moves of the blank tile
+        for each successor of current:
+            if successor is in CLOSED:
+                continue
+            new_g &lt;- g(current) + 1
+            if successor is not in OPEN OR new_g &lt; g(successor):
+                parent(successor) &lt;- current
+                g(successor) &lt;- new_g
+                h(successor) &lt;- no. of misplaced tiles
+                f(successor) &lt;- g(successor) + h(successor)
+                if successor is NOT in OPEN:
+                    add successor to OPEN
+    return FAILURE
+END</pre></div><div class="pane" data-t="trace"><h3>Tracing</h3><div class="trace-legend">↗  ↘  Successor arrows show each generated move; the selected minimum-f(n) state continues to the next layer.</div><p class="trace-caption">Branch trace follows PDF p. 7: show the successor states at each expanded g-level, including rejected alternatives; arrows indicate which state is expanded next and crossed states are not expanded.</p><p>Start and goal. <b>h(n)</b> = number of misplaced tiles (blank not counted), <b>g(n)</b> = moves so far, <b>f(n) = g(n) + h(n)</b>.</p><div class="row"><div class="bd tile"><i class="">2</i><i class="">8</i><i class="">3</i><i class="">1</i><i class="">6</i><i class="">4</i><i class=""> </i><i class="">7</i><i class="">5</i></div><span class="ar">start</span><div class="bd tile"><i class="">1</i><i class="">2</i><i class="">3</i><i class="">8</i><i class=""> </i><i class="">4</i><i class="">7</i><i class="">6</i><i class="">5</i></div><span class="ar">goal</span></div><div class="astep"><div class="ag">g(n) = 0</div><div class="bd tile"><i class="">2</i><i class="">8</i><i class="">3</i><i class="">1</i><i class="">6</i><i class="">4</i><i class=""> </i><i class="">7</i><i class="">5</i></div><div class="am">h(n) = 5<br/>f(n) = 5</div><div class="sibs"><div class="sib"><div class="bd tile sm"><i class="">2</i><i class="">8</i><i class="">3</i><i class=""> </i><i class="">6</i><i class="">4</i><i class="">1</i><i class="">7</i><i class="">5</i></div><small>h=5, f=6 ✗</small></div></div></div><div class="astep"><div class="ag">g(n) = 1</div><div class="bd tile"><i class="">2</i><i class="">8</i><i class="">3</i><i class="">1</i><i class="">6</i><i class="">4</i><i class="">7</i><i class=""> </i><i class="">5</i></div><div class="am">h(n) = 4<br/>f(n) = 5</div><div class="sibs"><div class="sib"><div class="bd tile sm"><i class="">2</i><i class="">8</i><i class="">3</i><i class="">1</i><i class="">6</i><i class="">4</i><i class="">7</i><i class="">5</i><i class=""> </i></div><small>h=5, f=7 ✗</small></div></div></div><div class="astep"><div class="ag">g(n) = 2</div><div class="bd tile"><i class="">2</i><i class="">8</i><i class="">3</i><i class="">1</i><i class=""> </i><i class="">4</i><i class="">7</i><i class="">6</i><i class="">5</i></div><div class="am">h(n) = 3<br/>f(n) = 5</div><div class="sibs"><div class="sib"><div class="bd tile sm"><i class="">2</i><i class="">8</i><i class="">3</i><i class=""> </i><i class="">1</i><i class="">4</i><i class="">7</i><i class="">6</i><i class="">5</i></div><small>h=3, f=6 ✗</small></div><div class="sib"><div class="bd tile sm"><i class="">2</i><i class="">8</i><i class="">3</i><i class="">1</i><i class="">4</i><i class=""> </i><i class="">7</i><i class="">6</i><i class="">5</i></div><small>h=4, f=7 ✗</small></div></div></div><div class="astep"><div class="ag">g(n) = 3</div><div class="bd tile"><i class="">2</i><i class=""> </i><i class="">3</i><i class="">1</i><i class="">8</i><i class="">4</i><i class="">7</i><i class="">6</i><i class="">5</i></div><div class="am">h(n) = 3<br/>f(n) = 6</div><div class="sibs"><div class="sib"><div class="bd tile sm"><i class="">2</i><i class="">3</i><i class=""> </i><i class="">1</i><i class="">8</i><i class="">4</i><i class="">7</i><i class="">6</i><i class="">5</i></div><small>h=4, f=8 ✗</small></div></div></div><div class="astep"><div class="ag">g(n) = 4</div><div class="bd tile"><i class=""> </i><i class="">2</i><i class="">3</i><i class="">1</i><i class="">8</i><i class="">4</i><i class="">7</i><i class="">6</i><i class="">5</i></div><div class="am">h(n) = 2<br/>f(n) = 6</div></div><div class="astep"><div class="ag">g(n) = 5</div><div class="bd tile"><i class="">1</i><i class="">2</i><i class="">3</i><i class=""> </i><i class="">8</i><i class="">4</i><i class="">7</i><i class="">6</i><i class="">5</i></div><div class="am">h(n) = 1<br/>f(n) = 6</div><div class="sibs"><div class="sib"><div class="bd tile sm"><i class="">1</i><i class="">2</i><i class="">3</i><i class="">7</i><i class="">8</i><i class="">4</i><i class=""> </i><i class="">6</i><i class="">5</i></div><small>h=2, f=8 ✗</small></div></div></div><div class="astep"><div class="ag">g(n) = 6</div><div class="bd tile"><i class="">1</i><i class="">2</i><i class="">3</i><i class="">8</i><i class=""> </i><i class="">4</i><i class="">7</i><i class="">6</i><i class="">5</i></div><div class="am">h(n) = 0<br/>f(n) = 6 ✓ goal</div></div><div class="box tip"><b class="bt">Result</b><p>Goal reached at g(n) = 6 with h(n) = 0, so <b>f(n) = 6 + 0 = 6</b>. Crossed-out boards are successors generated but not expanded (larger f than the chosen node).</p></div></div><div class="pane" data-t="code"><h3>Code</h3><div class="codewrap"><button class="cp">Copy</button><pre class="code"><code>import heapq
+print("Ayush R Kallingal\n1WN24CS057")
+GOAL =  (1, 2, 3,
+         8, 0, 4,
+         7, 6, 5)
+
+
+# Take initial state from user
+print("Enter initial state:")
+
+row1 = list(map(int, input("Row 1: ").split()))
+row2 = list(map(int, input("Row 2: ").split()))
+row3 = list(map(int, input("Row 3: ").split()))
+
+START = tuple(row1 + row2 + row3)
+
+
+def heuristic(state):
+    count = 0
+
+    for i in range(9):
+        if state[i] != 0 and state[i] != GOAL[i]:
+            count += 1
+
+    return count
+
+
+def get_neighbors(state):
+    neighbors = []
+
+    zero = state.index(0)
+    row = zero // 3
+    col = zero % 3
+
+    moves = [
+        (-1, 0),
+        (1, 0),
+        (0, -1),
+        (0, 1)
+    ]
+
+    for dr, dc in moves:
+        new_row = row + dr
+        new_col = col + dc
+
+        if 0 &lt;= new_row &lt; 3 and 0 &lt;= new_col &lt; 3:
+            new_zero = new_row * 3 + new_col
+
+            new_state = list(state)
+            new_state[zero], new_state[new_zero] = \
+                new_state[new_zero], new_state[zero]
+
+            neighbors.append(tuple(new_state))
+
+    return neighbors
+
+
+def a_star(start):
+    h = heuristic(start)
+
+    pq = [(h, 0, start, [start])]
+    visited = set()
+
+    while pq:
+        f, g, current, path = heapq.heappop(pq)
+
+        if current in visited:
+            continue
+
+        visited.add(current)
+
+        if current == GOAL:
+            return path
+
+        for neighbor in get_neighbors(current):
+
+            if neighbor in visited:
+                continue
+
+            new_g = g + 1
+            new_h = heuristic(neighbor)
+            new_f = new_g + new_h
+
+            heapq.heappush(
+                pq,
+                (new_f, new_g, neighbor, path + [neighbor])
+            )
+
+    return None
+
+
+def print_puzzle(state):
+    for i in range(0, 9, 3):
+        print(state[i], state[i + 1], state[i + 2])
+    print()
+
+
+solution = a_star(START)
+
+print("Initial State:")
+print_puzzle(START)
+
+print("Goal State:")
+print_puzzle(GOAL)
+
+print("Solution:")
+
+for step, state in enumerate(solution):
+    g = step
+    h = heuristic(state)
+    f = g + h
+
+    print("Step", step)
+    print_puzzle(state)
+    # print("g(n) =", g)
+    # print("h(n) =", h)
+    print("f(n) =", f)
+    print()</code></pre></div></div></div></section><section class="view" hidden="" id="p5"><div class="hero"><small>Program 5 · Uninformed search</small><h1>IDDFS — Iterative Deepening</h1></div><div class="tabs"><button class="on" data-t="algo">Algorithm</button><button data-t="trace">Tracing</button><button data-t="code">Code</button></div><div class="var" data-v="0"><div class="pane on" data-t="algo"><h3>Algorithm</h3><pre class="algo">function IDDFS(start, goal) returns result
+    depth = 0
+    while true:
+        result = DLS(start, goal, depth)
+        if result != CUTOFF
+            return result
+        depth = depth + 1
+
+function DLS(node, goal, limit) returns result or FAILURE
+    if node == goal
+        return node
+    if limit == 0
+        return CUTOFF
+    cutoff_occurred = FALSE
+    for each child in successor(node)
+        result = DLS(child, goal, limit - 1)
+        if result == goal-found
+            return result
+        if result == CUTOFF
+            cutoff_occurred = TRUE
+    if cutoff_occurred
+        return CUTOFF
+    else return FAILURE</pre></div><div class="pane" data-t="trace"><h3>Tracing</h3><p>Binary tree with 15 nodes; children are visited left to right. <b>Goal = 11</b>. Each iteration is a depth-limited DFS with a larger limit.</p><svg class="svg" viewbox="0 0 750 250"><line class="pth" x1="353" x2="177" y1="25" y2="88"></line><line class="" x1="353" x2="529" y1="25" y2="88"></line><line class="" x1="177" x2="89" y1="88" y2="151"></line><line class="pth" x1="177" x2="265" y1="88" y2="151"></line><line class="" x1="529" x2="441" y1="88" y2="151"></line><line class="" x1="529" x2="617" y1="88" y2="151"></line><line class="" x1="89" x2="45" y1="151" y2="215"></line><line class="" x1="89" x2="133" y1="151" y2="215"></line><line class="" x1="265" x2="221" y1="151" y2="215"></line><line class="pth" x1="265" x2="309" y1="151" y2="215"></line><line class="" x1="441" x2="397" y1="151" y2="215"></line><line class="" x1="441" x2="485" y1="151" y2="215"></line><line class="" x1="617" x2="573" y1="151" y2="215"></line><line class="" x1="617" x2="661" y1="151" y2="215"></line><circle class="nd" cx="353" cy="25" r="15"></circle><text x="353" y="30">1</text><circle class="nd" cx="177" cy="88" r="15"></circle><text x="177" y="93">2</text><circle class="nd" cx="529" cy="88" r="15"></circle><text x="529" y="93">3</text><circle class="nd" cx="89" cy="151" r="15"></circle><text x="89" y="156">4</text><circle class="nd" cx="265" cy="151" r="15"></circle><text x="265" y="156">5</text><circle class="nd" cx="441" cy="151" r="15"></circle><text x="441" y="156">6</text><circle class="nd" cx="617" cy="151" r="15"></circle><text x="617" y="156">7</text><circle class="nd" cx="45" cy="215" r="15"></circle><text x="45" y="220">8</text><circle class="nd" cx="133" cy="215" r="15"></circle><text x="133" y="220">9</text><circle class="nd" cx="221" cy="215" r="15"></circle><text x="221" y="220">10</text><circle class="nd g" cx="309" cy="215" r="15"></circle><text x="309" y="220">11</text><circle class="nd" cx="397" cy="215" r="15"></circle><text x="397" y="220">12</text><circle class="nd" cx="485" cy="215" r="15"></circle><text x="485" y="220">13</text><circle class="nd" cx="573" cy="215" r="15"></circle><text x="573" y="220">14</text><circle class="nd" cx="661" cy="215" r="15"></circle><text x="661" y="220">15</text></svg><div class="tbl"><table><tr><th>Iteration</th><th>Depth limit</th><th>Nodes visited (in order)</th></tr><tr><td>1</td><td>0</td><td>1</td></tr><tr><td>2</td><td>1</td><td>1 2 3</td></tr><tr><td>3</td><td>2</td><td>1 2 4 5 3 6 7</td></tr><tr><td>4</td><td>3</td><td>1 2 4 8 9 5 10 11 <b class="ok">✓ goal found</b></td></tr></table></div></div><div class="pane" data-t="code"><h3>Code</h3><div class="codewrap"><button class="cp">Copy</button><pre class="code"><code># 8-Puzzle using Depth Limited Search
+# 0 represents the blank space
+
+CUTOFF = "CUTOFF"
+FAILURE = "FAILURE"
+print("Ayush R Kallingal\n1WN24CS057")
+
+def find_blank(state):
+    for i in range(3):
+        for j in range(3):
+            if state[i][j] == 0:
+                return i, j
+
+
+def get_successors(state):
+    successors = []
+
+    x, y = find_blank(state)
+
+    # Up, Down, Left, Right
+    moves = [(-1, 0), (1, 0), (0, -1), (0, 1)]
+
+    for dx, dy in moves:
+        nx = x + dx
+        ny = y + dy
+
+        if 0 &lt;= nx &lt; 3 and 0 &lt;= ny &lt; 3:
+
+            new_state = [row[:] for row in state]
+
+            # Move blank
+            new_state[x][y], new_state[nx][ny] = \
+                new_state[nx][ny], new_state[x][y]
+
+            successors.append(new_state)
+
+    return successors
+
+
+def state_to_tuple(state):
+    return tuple(tuple(row) for row in state)
+
+
+def DLS(node, goal, limit, path, visited):
+
+    # Goal found
+    if node == goal:
+        return path
+
+    # Depth limit reached
+    if limit == 0:
+        return CUTOFF
+
+    cutoff_occurred = False
+
+    for child in get_successors(node):
+
+        child_tuple = state_to_tuple(child)
+
+        # Avoid repeating states in current path
+        if child_tuple in visited:
+            continue
+
+        visited.add(child_tuple)
+        path.append(child)
+
+        result = DLS(
+            child,
+            goal,
+            limit - 1,
+            path,
+            visited
+        )
+
+        # Solution found
+        if result != CUTOFF and result != FAILURE:
+            return result
+
+        # Some node reached the depth limit
+        if result == CUTOFF:
+            cutoff_occurred = True
+
+        path.pop()
+        visited.remove(child_tuple)
+
+    if cutoff_occurred:
+        return CUTOFF
+
+    return FAILURE
+
+
+def IDDFS(start, goal, limit):
+
+    path = [start]
+
+    visited = {state_to_tuple(start)}
+
+    return DLS(
+        start,
+        goal,
+        limit,
+        path,
+        visited
+    )
+
+
+# ---------------------------------------
+# INPUT INITIAL STATE
+# ---------------------------------------
+
+print("Enter Initial State:")
+print("Use 0 for the blank space")
+
+initial = []
+
+for i in range(3):
+    row = list(map(int, input(f"Row {i + 1}: ").split()))
+    initial.append(row)
+
+
+# ---------------------------------------
+# INPUT LIMIT
+# ---------------------------------------
+
+limit = int(input("\nEnter depth limit: "))
+
+
+# ---------------------------------------
+# GOAL STATE
+# ---------------------------------------
+
+goal = [
+    [1, 2, 3],
+    [4, 5, 6],
+    [7, 8, 0]
+]
+
+
+# ---------------------------------------
+# START SEARCH
+# ---------------------------------------
+
+result = IDDFS(initial, goal, limit)
+
+
+# ---------------------------------------
+# OUTPUT
+# ---------------------------------------
+
+if result == CUTOFF:
+
+    print("\nCUTOFF")
+    print("Goal was not found within the given depth limit.")
+
+elif result == FAILURE:
+
+    print("\nFAILURE")
+    print("No solution exists within the given depth limit.")
+
+else:
+
+    path = result
+
+    path_cost = len(path) - 1
+
+    print("\nGoal Found!")
+
+    print("\nSolution Path:")
+
+    for state in path:
+
+        for row in state:
+            print(row)
+
+        print()
+
+    print("Path Cost:", path_cost)</code></pre></div></div></div></section><section class="view" hidden="" id="p6"><div class="hero"><small>Program 6 · Local search</small><h1>Hill Climbing — 4-Queens</h1></div><div class="tabs"><button class="on" data-t="algo">Algorithm</button><button data-t="trace">Tracing</button><button data-t="code">Code</button></div><div class="var" data-v="0"><div class="pane on" data-t="algo"><h3>Algorithm</h3><pre class="algo">function HILL-CLIMBING(problem) returns a state that is a local maximum
+    current &lt;- MAKE-NODE(problem.INITIAL-STATE)
+    loop do
+        neighbor &lt;- a highest valued successor of current
+        if neighbor.VALUE &lt;= current.VALUE
+            return current.STATE
+        current &lt;- neighbor
+
+Cost function:  h(x) = sum over i &lt; j of 1 if |xi - xj| = |i - j| (same column or diagonal), else 0
+Neighbours:     swap the queens of two rows</pre></div><div class="pane" data-t="trace"><h3>Tracing</h3><p class="trace-caption">Neighbour exploration follows PDF pp. 10–11: each swap is a separate successor, and the selected lowest-cost state leads to the next iteration.</p><p>State = column of the queen in each row: (x₀, x₁, x₂, x₃). Cost <b>h(x)</b> = number of attacking pairs (same column or same diagonal). Neighbours = swap two entries.</p><div class="row"><div class="bd q4"><i class=""> </i><i class=""> </i><i class=""> </i><i class="">Q</i><i class=""> </i><i class="">Q</i><i class=""> </i><i class=""> </i><i class=""> </i><i class=""> </i><i class="">Q</i><i class=""> </i><i class="">Q</i><i class=""> </i><i class=""> </i><i class=""> </i></div><div><b>Initial state</b> (3, 1, 2, 0)<br/>cost = 2</div></div><h4>Iteration 1 — current (3, 1, 2, 0), cost 2</h4><div class="tbl"><table class=""><tr><th>Swap</th><th>Neighbour</th><th>Cost</th></tr><tr><td>x₀ ↔ x₁</td><td>(1, 3, 2, 0)</td><td><b>1</b> ✓ best</td></tr><tr><td>x₀ ↔ x₂</td><td>(2, 1, 3, 0)</td><td>1</td></tr><tr><td>x₀ ↔ x₃</td><td>(0, 1, 2, 3)</td><td>6</td></tr><tr><td>x₁ ↔ x₂</td><td>(3, 2, 1, 0)</td><td>6</td></tr><tr><td>x₁ ↔ x₃</td><td>(3, 0, 2, 1)</td><td>1</td></tr><tr><td>x₂ ↔ x₃</td><td>(3, 1, 0, 2)</td><td>1</td></tr></table></div><p>Select <b>x₀ ↔ x₁</b> → (1, 3, 2, 0) with cost 1.</p><h4>Iteration 2 — current (1, 3, 2, 0), cost 1</h4><div class="tbl"><table class=""><tr><th>Swap</th><th>Neighbour</th><th>Cost</th></tr><tr><td>x₀ ↔ x₁</td><td>(3, 1, 2, 0)</td><td>2</td></tr><tr><td>x₀ ↔ x₂</td><td>(2, 3, 1, 0)</td><td>2</td></tr><tr><td>x₀ ↔ x₃</td><td>(0, 3, 2, 1)</td><td>4</td></tr><tr><td>x₁ ↔ x₂</td><td>(1, 2, 3, 0)</td><td>4</td></tr><tr><td>x₁ ↔ x₃</td><td>(1, 0, 2, 3)</td><td>2</td></tr><tr><td>x₂ ↔ x₃</td><td>(1, 3, 0, 2)</td><td><b>0</b> ✓ best</td></tr></table></div><p>Select <b>x₂ ↔ x₃</b> → (1, 3, 0, 2) with cost 0.</p><div class="row"><div class="bd q4"><i class=""> </i><i class="">Q</i><i class=""> </i><i class=""> </i><i class=""> </i><i class=""> </i><i class=""> </i><i class="">Q</i><i class="">Q</i><i class=""> </i><i class=""> </i><i class=""> </i><i class=""> </i><i class=""> </i><i class="">Q</i><i class=""> </i></div><div><b>Goal state</b> (1, 3, 0, 2)<br/>no attacks · final cost 0 · total swaps 2</div></div></div><div class="pane" data-t="code"><h3>Code</h3><div class="codewrap"><button class="cp">Copy</button><pre class="code"><code>
+def calculate_cost(state):
+    cost = 0
+
+    # Check every pair of queens
+    for i in range(4):
+        for j in range(i + 1, 4):
+
+            # Same row or same diagonal
+            if state[i] == state[j] or abs(state[i] - state[j]) == abs(i - j):
+                cost += 1
+
+    return cost
+
+
+def hill_climbing(state):
+    swaps = 0
+
+    print("\nInitial State:", state)
+    print("Initial Cost:", calculate_cost(state))
+
+    while calculate_cost(state) != 0:
+
+        current_cost = calculate_cost(state)
+        neighbors = []
+
+        # Generate all neighboring states
+        for i in range(4):
+            for j in range(i + 1, 4):
+
+                neighbor = state.copy()
+
+                # Swap the row positions of two queens
+                neighbor[i], neighbor[j] = neighbor[j], neighbor[i]
+
+                neighbor_cost = calculate_cost(neighbor)
+
+                neighbors.append((neighbor_cost, i, j, neighbor))
+
+        # Select the neighbor with minimum cost
+        # Tie-breaking: smallest subscript pair
+        neighbors.sort(key=lambda x: (x[0], x[1], x[2]))
+
+        best_cost, i, j, best_neighbor = neighbors[0]
+
+        print("\nCurrent State:", state)
+        print("Current Cost:", current_cost)
+
+        print("Neighbor Costs:")
+        for cost, a, b, neighbor in neighbors:
+            print(f"Swap (x{a}, x{b}) -&gt; {neighbor}, Cost = {cost}")
+
+        # Check whether an improvement is possible
+        if best_cost &gt;= current_cost:
+            print("\nHill Climbing terminated at a local minimum.")
+            break
+
+        # Perform the selected swap
+        state = best_neighbor
+        swaps += 1
+
+        print("Selected Swap: (x{}, x{})".format(i, j))
+        print("Next State:", state)
+        print("Next Cost:", best_cost)
+        print("Number of Swaps:", swaps)
+
+    print("\n----- FINAL RESULT -----")
+    print("Final State:", state)
+    print("Final Cost:", calculate_cost(state))
+    print("Total Swaps Performed:", swaps)
+
+    if calculate_cost(state) == 0:
+        print("Goal State Reached!")
+
+
+# Input initial state
+print("Enter initial row positions of queens (0 to 3):")
+
+x0 = int(input("Enter x0: "))
+x1 = int(input("Enter x1: "))
+x2 = int(input("Enter x2: "))
+x3 = int(input("Enter x3: "))
+
+initial_state = [x0, x1, x2, x3]
+
+# Validate input
+if sorted(initial_state) != [0, 1, 2, 3]:
+    print("Invalid input! Enter each value from 0 to 3 exactly once.")
+else:
+    hill_climbing(initial_state)</code></pre></div></div></div></section><section class="view" hidden="" id="p7"><div class="hero"><small>Program 7 · Local search</small><h1>Simulated Annealing — 8-Queens</h1></div><div class="tabs"><button class="on" data-t="algo">Algorithm</button><button data-t="trace">Tracing</button><button data-t="code">Code</button></div><div class="var" data-v="0"><div class="pane on" data-t="algo"><h3>Algorithm</h3><pre class="algo">Algorithm Simulated Annealing
+    current &lt;- initial_state
+    T &lt;- a large positive value
+    while T &gt; 0 do
+        next &lt;- a random neighbor of current
+        dE &lt;- current.cost - next.cost
+        if dE &gt; 0 then
+            current &lt;- next
+        else
+            current &lt;- next with probability p = e^(dE/T)
+        decrement T
+    return current
+
+P(accept worse move) = e^(dE/kT),   dE = value(next) - value(current)</pre></div><div class="pane" data-t="trace"><h3>Tracing</h3><p>Worked example (illustrative numbers): cost = attacking pairs, ΔE = current.cost − next.cost, cooling T ← 0.8·T. Worse moves are accepted only if the random number r &lt; e<sup>ΔE/T</sup>.</p><div class="tbl"><table class=""><tr><th>T</th><th>current cost</th><th>next cost</th><th>ΔE</th><th>P(accept)</th><th>r</th><th>decision</th></tr><tr><td>10.00</td><td>5</td><td>3</td><td>2</td><td>1 (better)</td><td>—</td><td>✓ accept</td></tr><tr><td>8.00</td><td>3</td><td>4</td><td>-1</td><td>e<sup>-1/8.00</sup> = 0.882</td><td>0.50</td><td>✓ accept</td></tr><tr><td>6.40</td><td>4</td><td>6</td><td>-2</td><td>e<sup>-2/6.40</sup> = 0.732</td><td>0.90</td><td>✗ reject</td></tr><tr><td>5.12</td><td>4</td><td>2</td><td>2</td><td>1 (better)</td><td>—</td><td>✓ accept</td></tr><tr><td>4.10</td><td>2</td><td>0</td><td>2</td><td>1 (better)</td><td>—</td><td>✓ accept</td></tr></table></div><div class="box tip"><b class="bt">What to notice</b><p>While T is high the worse move (cost 3 → 4) is accepted; as T falls the algorithm behaves like hill climbing. Your program’s run: initial state [0, 4, 2, 5, 7, 1, 6, 3] with cost 5 reaches a final cost of 0.</p></div></div><div class="pane" data-t="code"><h3>Code</h3><div class="codewrap"><button class="cp">Copy</button><pre class="code"><code>import random
+import math
+
+N = 8
+
+def calculate_cost(board):
+    cost = 0
+    for i in range(N):
+        for j in range(i + 1, N):
+            if board[i] == board[j] or abs(board[i] - board[j]) == abs(i - j):
+                cost += 1
+    return cost
+
+
+def display_board(board):
+    for row in range(N):
+        for col in range(N):
+            if board[col] == row:
+                print(" Q ", end="")
+            else:
+                print(" . ", end="")
+        print()
+
+
+def simulated_annealing():
+    # Initial configuration
+    current = [0, 4, 2, 5, 7, 1, 6, 3]
+
+    temperature = 1000
+    cooling_rate = 0.99
+
+    print("SIMULATED ANNEALING - 8 QUEENS PROBLEM")
+
+    print("\nInitial State:", current)
+    print("Initial Cost:", calculate_cost(current))
+
+    while temperature &gt; 0.01:
+
+        current_cost = calculate_cost(current)
+
+        if current_cost == 0:
+            print("\nGoal State Reached!")
+            break
+
+        neighbor = current.copy()
+
+        col = random.randint(0, N - 1)
+        row = random.randint(0, N - 1)
+        neighbor[col] = row
+
+        neighbor_cost = calculate_cost(neighbor)
+        delta = neighbor_cost - current_cost
+
+        if delta &lt; 0 or random.random() &lt; math.exp(-delta / temperature):
+            current = neighbor
+
+        temperature *= cooling_rate
+
+    if calculate_cost(current) == 0:
+        print("\nFinal Solution:", current)
+        print("Final Cost:", calculate_cost(current))
+
+        print("\nFinal Chessboard:")
+        display_board(current)
+    else:
+        print("\nGoal State Not Reached!")
+
+
+simulated_annealing()</code></pre></div></div></div></section><section class="view" hidden="" id="p8"><div class="hero"><small>Program 8 · Propositional logic</small><h1>Truth-Table Entailment</h1></div><div class="tabs"><button class="on" data-t="algo">Algorithm</button><button data-t="trace">Tracing</button><button data-t="code">Code</button></div><div class="var" data-v="0"><div class="pane on" data-t="algo"><h3>Algorithm</h3><pre class="algo">function TT-ENTAILS?(KB, a) returns True or False
+    inputs: KB, a (query)
+    symbols: a list of proposition symbols in KB and a
+    return TT-CHECK-ALL(KB, a, symbols, {})
+
+function TT-CHECK-ALL(KB, a, symbols, model) returns true or false
+    if EMPTY?(symbols)
+        if PL-TRUE?(KB, model)
+            return PL-TRUE?(a, model)
+        else
+            return true        // when KB is false, always return true
+    else do
+        P &lt;- FIRST(symbols)
+        rest &lt;- REST(symbols)
+        return ( TT-CHECK-ALL(KB, a, rest, model U {P = true})
+                 and
+                 TT-CHECK-ALL(KB, a, rest, model U {P = false}) )</pre></div><div class="pane" data-t="trace"><h3>Tracing</h3><p>KB = (Q → P) ∧ (P → ¬Q) ∧ (Q ∨ R). 3 symbols → 2³ = 8 models. KB is true only in the rows marked ✓ (the models of KB).</p><div class="tbl"><table class="c"><tr><th>P</th><th>Q</th><th>R</th><th>Q→P</th><th>P→¬Q</th><th>Q∨R</th><th>KB</th><th>R</th><th>R→P</th><th>Q→R</th></tr><tr><td>0</td><td>0</td><td>0</td><td>T</td><td>T</td><td>F</td><td>F</td><td>F</td><td>T</td><td>T</td></tr><tr><td>0</td><td>0</td><td>1</td><td>T</td><td>T</td><td>T</td><td><b>T ✓</b></td><td>T</td><td>F</td><td>T</td></tr><tr><td>0</td><td>1</td><td>0</td><td>F</td><td>T</td><td>T</td><td>F</td><td>F</td><td>T</td><td>F</td></tr><tr><td>0</td><td>1</td><td>1</td><td>F</td><td>T</td><td>T</td><td>F</td><td>T</td><td>F</td><td>T</td></tr><tr><td>1</td><td>0</td><td>0</td><td>T</td><td>T</td><td>F</td><td>F</td><td>F</td><td>T</td><td>T</td></tr><tr><td>1</td><td>0</td><td>1</td><td>T</td><td>T</td><td>T</td><td><b>T ✓</b></td><td>T</td><td>T</td><td>T</td></tr><tr><td>1</td><td>1</td><td>0</td><td>T</td><td>F</td><td>T</td><td>F</td><td>F</td><td>T</td><td>F</td></tr><tr><td>1</td><td>1</td><td>1</td><td>T</td><td>F</td><td>T</td><td>F</td><td>T</td><td>T</td><td>T</td></tr></table></div><div class="tbl"><table class=""><tr><th>Query α</th><th>α in every KB-true row?</th><th>KB ⊨ α</th></tr><tr><td>R</td><td>T, T</td><td><b>Yes</b></td></tr><tr><td>R → P</td><td>T, F</td><td><b>No</b></td></tr><tr><td>Q → R</td><td>T, T</td><td><b>Yes</b></td></tr></table></div></div><div class="pane" data-t="code"><h3>Code</h3><div class="codewrap"><button class="cp">Copy</button><pre class="code"><code>from itertools import product
+
+print("P Q R | Q-&gt;P | P-&gt;~Q | QvR | KB")
+print("-" * 39)
+
+models = []
+
+for P, Q, R in product([True, False], repeat=3):
+    sentence1 = (not Q) or P       # Q -&gt; P
+    sentence2 = (not P) or (not Q) # P -&gt; ~Q
+    sentence3 = Q or R             # Q v R
+
+    KB = sentence1 and sentence2 and sentence3
+
+    print(
+        f"{int(P)} {int(Q)} {int(R)} |"
+        f"   {int(sentence1)}  |"
+        f"   {int(sentence2)}   |"
+        f"  {int(sentence3)}  |"
+        f"  {int(KB)}"
+    )
+
+    if KB:
+        models.append((P, Q, R))
+
+print("\nModels of KB:")
+for model in models:
+    print(f"P={int(model[0])}, Q={int(model[1])}, R={int(model[2])}")
+
+# Check entailment: KB entails X if X is true in every model of KB
+entails_R = all(R for P, Q, R in models)
+entails_R_implies_P = all((not R) or P for P, Q, R in models)
+entails_Q_implies_R = all((not Q) or R for P, Q, R in models)
+
+print("\nAnswers:")
+print("ii) Does KB entail R?", entails_R)
+print("iii) Does KB entail R -&gt; P?", entails_R_implies_P)
+print("iv) Does KB entail Q -&gt; R?", entails_Q_implies_R)</code></pre></div></div></div></section><section class="view" hidden="" id="p9"><div class="hero"><small>Program 9 · First-order logic</small><h1>Unification in FOL</h1></div><div class="tabs"><button class="on" data-t="algo">Algorithm</button><button data-t="trace">Tracing</button><button data-t="code">Code</button></div><div class="var" data-v="0"><div class="pane on" data-t="algo"><h3>Algorithm</h3><pre class="algo">Algorithm Unify(Ψ₁, Ψ₂)
+Step 1: If Ψ₁ or Ψ₂ is a variable or constant, then
+    (a) If Ψ₁ and Ψ₂ are identical, then return NIL
+    (b) Else if Ψ₁ is a variable, then
+        1. if Ψ₁ occurs in Ψ₂, then return FAILURE
+        2. else return {(Ψ₂ / Ψ₁)}
+    (c) Else if Ψ₂ is a variable, then
+        1. if Ψ₂ occurs in Ψ₁, then return FAILURE
+        2. else return {(Ψ₁ / Ψ₂)}
+    (d) Else return FAILURE
+Step 2: If the initial predicate symbols in Ψ₁ and Ψ₂ are not same, then return FAILURE
+Step 3: If Ψ₁ and Ψ₂ have different numbers of arguments, then return FAILURE
+Step 4: Set Substitution set (SUBST) to NIL
+Step 5: For i = 1 to the number of elements in Ψ₁:
+    (a) Call Unify with the i-th element of Ψ₁ and the i-th element of Ψ₂ and put the result into S
+    (b) If S = FAILURE then return FAILURE
+    (c) If S != NIL then
+        1. Apply S to the remainder of both L1 and L2
+        2. SUBST = APPEND(S, SUBST)
+Step 6: Return SUBST</pre></div><div class="pane" data-t="trace"><h3>Tracing</h3><p>Worked examples (constants start with a capital letter, variables are lowercase).</p><h4>Example 1 — UNIFY( Knows(John, x), Knows(y, Mother(y)) )</h4><div class="tbl"><table class=""><tr><th>Step</th><th>Check</th><th>Result</th></tr><tr><td>2–3</td><td>Same predicate Knows, 2 arguments each</td><td>continue</td></tr><tr><td>5 (i = 1)</td><td>UNIFY(John, y): y is a variable, y does not occur in John</td><td>S = {John/y}; apply S to the rest → Knows(John, x), Knows(John, Mother(John))</td></tr><tr><td>5 (i = 2)</td><td>UNIFY(x, Mother(John)): x is a variable, x does not occur in Mother(John)</td><td>S = {Mother(John)/x}; SUBST = {Mother(John)/x, John/y}</td></tr><tr><td>6</td><td>Return SUBST</td><td><b>θ = {y/John, x/Mother(John)}</b></td></tr></table></div><h4>Example 2 — UNIFY( Eats(x, Apple), Eats(Riya, y) )</h4><div class="tbl"><table class=""><tr><th>Step</th><th>Check</th><th>Result</th></tr><tr><td>5 (i = 1)</td><td>UNIFY(x, Riya)</td><td>{Riya/x}</td></tr><tr><td>5 (i = 2)</td><td>UNIFY(Apple, y) after applying {Riya/x}</td><td>{Apple/y}</td></tr><tr><td>6</td><td>Return SUBST</td><td><b>θ = {x/Riya, y/Apple}</b> → Eats(Riya, Apple)</td></tr></table></div><h4>Failure cases</h4><div class="tbl"><table class=""><tr><th>Pair</th><th>Why it fails</th></tr><tr><td>Knows(John, x) and Likes(y, z)</td><td>Step 2: predicate symbols differ</td></tr><tr><td>P(x, y) and P(x)</td><td>Step 3: different number of arguments</td></tr><tr><td>x and F(x)</td><td>Step 1: occurs check — x occurs in F(x)</td></tr></table></div><div class="box warn"><b class="bt">About your program</b><p>The code treats a lowercase name as a variable (<code>is_variable</code>), so it reads <code>apple</code> as a variable too. Use capital letters for constants if you want the textbook answer above.</p></div></div><div class="pane" data-t="code"><h3>Code</h3><div class="codewrap"><button class="cp">Copy</button><pre class="code"><code>print("Ayush R Kallingal\n1WN24CS057")
+def is_variable(x):
+    return x[0].islower() and "(" not in x
+
+def parse(expr):
+    expr = expr.strip()
+    if "(" not in expr:
+        return expr
+    name, args = expr.split("(", 1)
+    args = args[:-1]
+    result = []
+    depth = 0
+    start = 0
+    for i, ch in enumerate(args):
+        if ch == "(":
+            depth += 1
+        elif ch == ")":
+            depth -= 1
+        elif ch == "," and depth == 0:
+            result.append(args[start:i].strip())
+            start = i + 1
+    result.append(args[start:].strip())
+    return name.strip(), result
+
+def apply_substitution(expr, θ):
+    if expr in θ:
+        return apply_substitution(θ[expr], θ)
+    if "(" not in expr:
+        return expr
+    name, args = parse(expr)
+    return name + "(" + ",".join(
+        apply_substitution(arg, θ) for arg in args
+    ) + ")"
+
+def occurs(var, expr, θ):
+    expr = apply_substitution(expr, θ)
+    if var == expr:
+        return True
+    if "(" not in expr:
+        return False
+    name, args = parse(expr)
+    return any(occurs(var, arg, θ) for arg in args)
+
+def unify_var(var, expr, θ):
+    if var in θ:
+        return unify(θ[var], expr, θ)
+
+    if is_variable(expr) and expr in θ:
+        return unify(var, θ[expr], θ)
+
+    if occurs(var, expr, θ):
+        return None
+
+    θ[var] = expr
+    return θ
+
+def unify(e1, e2, θ=None):
+    if θ is None:
+        θ = {}
+
+    e1 = apply_substitution(e1, θ)
+    e2 = apply_substitution(e2, θ)
+
+    if e1 == e2:
+        return θ
+
+    if is_variable(e1):
+        return unify_var(e1, e2, θ)
+
+    if is_variable(e2):
+        return unify_var(e2, e1, θ)
+
+    if "(" not in e1 or "(" not in e2:
+        return None
+
+    name1, args1 = parse(e1)
+    name2, args2 = parse(e2)
+
+    if name1 != name2 or len(args1) != len(args2):
+        return None
+
+    for a, b in zip(args1, args2):
+        θ = unify(a, b, θ)
+        if θ is None:
+            return None
+
+    return θ
+
+e1 = input("Enter first expression: ")
+e2 = input("Enter second expression: ")
+
+result = unify(e1, e2)
+
+if result is None:
+    print("Unification Failed")
+else:
+    print("Unification Successful")
+    print("Most General Unifier (MGU):")
+    for var, value in result.items():
+        print(var, "=", apply_substitution(value, result))
+    print("Unified Expression:", apply_substitution(e1, result))</code></pre></div></div></div></section><section class="view" hidden="" id="p10"><div class="hero"><small>Program 10 · First-order logic</small><h1>Forward Reasoning</h1></div><div class="tabs"><button class="on" data-t="algo">Algorithm</button><button data-t="trace">Tracing</button><button data-t="code">Code</button></div><div class="var" data-v="0"><div class="pane on" data-t="algo"><h3>Algorithm</h3><pre class="algo">function FOL-FC-ASK(KB, a) returns a substitution or FALSE
+    input: KB - knowledge base, a - set of FOL clauses, query - an atomic sentence
+    local variables: new, the new sentences inferred on each iteration
+    repeat until new is empty:
+        new &lt;- {}
+        for each rule in KB
+            (p1 ^ ... ^ pn =&gt; q) &lt;- STANDARDIZE-VARIABLES(rule)
+            for each θ such that SUBST(θ, p1 ^ ... ^ pn) = SUBST(θ, p1' ^ ... ^ pn')
+                                     for some p1', ..., pn' in KB
+                q' &lt;- SUBST(θ, q)
+                if q' does not unify with some sentence already in KB:
+                    add q' to new
+                    φ &lt;- UNIFY(q', a)
+                    if φ is not FAIL
+                        return φ
+        add new to KB
+    return FALSE</pre></div><div class="pane" data-t="trace"><h3>Tracing</h3><p>Colonel West: “It is a crime for an American to sell weapons to hostile nations.” Facts and rules (as in your program):</p><div class="tbl"><table class=""><tr><th>Facts</th><th>Rules</th></tr><tr><td>American(Robert)<br/>Missile(T1)<br/>Owns(A, T1)<br/>Enemy(A, America)</td><td>Missile(x) → Weapon(x)<br/>Missile(x) ∧ Owns(A, x) → Sells(Robert, x, A)<br/>Enemy(x, America) → Hostile(x)<br/>American(p) ∧ Weapon(q) ∧ Sells(p, q, r) ∧ Hostile(r) → Criminal(p)</td></tr></table></div><div class="tbl"><table class=""><tr><th>Iteration</th><th>New fact inferred</th><th>Rule used</th><th>Matched facts</th></tr><tr><td>1</td><td>Weapon(T1)</td><td>Missile(x) → Weapon(x)</td><td>Missile(T1)</td></tr><tr><td>1</td><td>Sells(Robert, T1, A)</td><td>Missile(x) ∧ Owns(A, x) → Sells(Robert, x, A)</td><td>Missile(T1), Owns(A, T1)</td></tr><tr><td>1</td><td>Hostile(A)</td><td>Enemy(x, America) → Hostile(x)</td><td>Enemy(A, America)</td></tr><tr><td>2</td><td><b>Criminal(Robert)</b></td><td>American(p) ∧ Weapon(q) ∧ Sells(p, q, r) ∧ Hostile(r) → Criminal(p)</td><td>American(Robert), Weapon(T1), Sells(Robert, T1, A), Hostile(A)</td></tr><tr><td>3</td><td>—</td><td>no new facts</td><td>stop</td></tr></table></div><div class="dag"><div class="dl"><span>American(Robert)</span><span>Missile(T1)</span><span>Owns(A, T1)</span><span>Enemy(A, America)</span></div><div class="dl"><span>Weapon(T1)</span><span>Sells(Robert, T1, A)</span><span>Hostile(A)</span></div><div class="dl"><span class="g">Criminal(Robert)</span></div></div><p>Query Criminal(Robert): present in the knowledge base after iteration 2 → <b>TRUE</b>.</p></div><div class="pane" data-t="code"><h3>Code</h3><div class="codewrap"><button class="cp">Copy</button><pre class="code"><code>
+import re
+
+# ---------------------------------------
+# FIRST ORDER LOGIC - FORWARD CHAINING
+# ---------------------------------------
+print("Ayush R Kallingal\n1WN24CS057")
+
+def parse_atom(text):
+    match = re.fullmatch(
+        r"\s*([A-Za-z_]\w*)\s*\((.*?)\)\s*",
+        text
+    )
+
+    if not match:
+        raise ValueError(f"Invalid statement: {text}")
+
+    predicate = match.group(1)
+    args = tuple(x.strip() for x in match.group(2).split(","))
+
+    if args == ("",):
+        args = ()
+
+    return predicate, args
+
+
+def is_variable(value):
+    return value[0].islower()
+
+
+def unify(pattern, fact, bindings):
+    if pattern[0] != fact[0] or len(pattern[1]) != len(fact[1]):
+        return None
+
+    result = bindings.copy()
+
+    for p, f in zip(pattern[1], fact[1]):
+
+        if is_variable(p):
+            if p in result:
+                if result[p] != f:
+                    return None
+            else:
+                result[p] = f
+
+        elif p != f:
+            return None
+
+    return result
+
+
+def substitute(atom, bindings):
+    predicate, args = atom
+
+    new_args = tuple(bindings.get(x, x) for x in args)
+
+    # Only infer fully instantiated facts
+    if any(is_variable(x) for x in new_args):
+        return None
+
+    return predicate, new_args
+
+
+def find_matches(premises, facts):
+    if not premises:
+        yield {}
+        return
+
+    def search(index, bindings):
+        if index == len(premises):
+            yield bindings
+            return
+
+        premise = premises[index]
+
+        for fact in list(facts):
+            matched = unify(premise, fact, bindings)
+
+            if matched is not None:
+                yield from search(index + 1, matched)
+
+    yield from search(0, {})
+
+
+def forward_chaining(kb):
+    facts = set()
+    rules = []
+
+    # Read facts and rules
+    for line in kb.splitlines():
+        line = line.strip()
+
+        if not line:
+            continue
+
+        if "-&gt;" in line:
+            left, right = line.split("-&gt;", 1)
+
+            premises = [
+                parse_atom(x)
+                for x in left.split("&amp;")
+            ]
+
+            conclusion = parse_atom(right)
+
+            rules.append((premises, conclusion))
+
+        else:
+            facts.add(parse_atom(line))
+
+    print("\nInitial Facts:")
+    for fact in sorted(facts):
+        print(fact)
+
+    # Forward chaining until no new facts are generated
+    changed = True
+
+    while changed:
+        changed = False
+        new_facts = set()
+
+        for premises, conclusion in rules:
+
+            for bindings in find_matches(premises, facts):
+
+                inferred = substitute(conclusion, bindings)
+
+                if inferred is not None and inferred not in facts:
+                    new_facts.add(inferred)
+
+        if new_facts:
+            print("\nNewly Inferred Facts:")
+
+            for fact in sorted(new_facts):
+                print(fact)
+
+            facts.update(new_facts)
+            changed = True
+
+    return facts
+
+
+# ---------------------------------------
+# MAIN PROGRAM
+# ---------------------------------------
+
+print("=" * 50)
+print(" FIRST ORDER LOGIC - FORWARD CHAINING")
+print("=" * 50)
+
+print("\nEnter Knowledge Base.")
+print("Enter one fact or rule per line.")
+print("Type END when the knowledge base is complete.\n")
+
+kb_lines = []
+
+while True:
+    line = input()
+
+    if line.strip().upper() == "END":
+        break
+
+    if line.strip():
+        kb_lines.append(line)
+
+kb = "\n".join(kb_lines)
+
+# Generate all possible inferences
+knowledge = forward_chaining(kb)
+
+print("\n" + "=" * 50)
+print(" KNOWLEDGE BASE READY")
+print("=" * 50)
+
+# Continuously accept queries
+while True:
+
+    query = input("\nEnter statement to prove (or EXIT): ").strip()
+
+    if query.upper() == "EXIT":
+        print("\nExiting Forward Chaining Program.")
+        break
+
+    try:
+        statement = parse_atom(query)
+
+        if any(is_variable(x) for x in statement[1]):
+            print("Please enter a ground statement (no variables).")
+            continue
+
+        print("\nQuery:", query)
+
+        if statement in knowledge:
+            print("RESULT: TRUE")
+            print("PROOF: The statement is supported by the Knowledge Base.")
+        else:
+            print("RESULT: FALSE")
+            print("PROOF: The statement cannot be inferred from the Knowledge Base.")
+
+    except ValueError as error:
+        print("Invalid input:", error)</code></pre></div></div></div></section><section class="view" hidden="" id="p11"><div class="hero"><small>Program 11 · First-order logic</small><h1>Resolution Proof</h1></div><div class="tabs"><button class="on" data-t="algo">Algorithm</button><button data-t="trace">Tracing</button><button data-t="code">Code</button></div><div class="var" data-v="0"><div class="pane on" data-t="algo"><h3>Algorithm</h3><pre class="algo">START
+1. Initialize knowledge base (KB)
+2. Accept the given premises as FOL statements
+3. Accept the query to be proved
+4. Convert all FOL into CNF
+    (a) Eliminate biconditional statements (&lt;=&gt;)
+    (b) Eliminate implications (-&gt;)
+    (c) Move negations (~) inside using De Morgan's theorem
+    (d) Standardize variables
+    (e) Eliminate existential quantifiers using skolemization
+    (f) Drop universal quantifiers
+    (g) Convert into clause by applying distribution law of OR over AND
+5. Negate the query and convert it into CNF
+6. Add the negated query to the KB
+7. Apply resolution:
+    (a) Select two clauses containing complementary literals
+    (b) Perform unification to find suitable substitutions
+    (c) Apply the substitutions
+    (d) Resolve the clauses to generate a new clause
+    (e) Add the clause to the KB
+8. Repeat step 7 until:
+    IF an empty clause ({}) is obtained THEN
+        PRINT "Query is Proved"
+    ELSE if no new clauses can be generated THEN
+        PRINT "Query cannot be proved"
+END</pre></div><div class="pane" data-t="trace"><h3>Tracing</h3><p>Premises converted to CNF (clauses C1–C7), then the query is negated and added.</p><div class="tbl"><table class=""><tr><th>#</th><th>English</th><th>FOL</th><th>Clause (CNF)</th></tr><tr><td>1</td><td>John likes all kinds of food</td><td>∀x food(x) → likes(John, x)</td><td>C1: ¬Food(x) ∨ Likes(John, x)</td></tr><tr><td>2</td><td>Apple and vegetables are food</td><td>food(Apple) ∧ food(Vegetables)</td><td>C2: Food(Apple)   C3: Food(Vegetables)</td></tr><tr><td>3</td><td>Anything anyone eats and is not killed by is food</td><td>∀x∀y [eats(y, x) ∧ ¬killed(y)] → food(x)</td><td>C4: ¬Eats(y, z) ∨ Killed(y) ∨ Food(z)</td></tr><tr><td>4</td><td>Anil eats peanuts and is still alive</td><td>eats(Anil, Peanuts) ∧ alive(Anil)</td><td>C5: Eats(Anil, Peanuts)   C6: Alive(Anil)</td></tr><tr><td>5</td><td>Anyone alive is not killed</td><td>∀g alive(g) → ¬killed(g)</td><td>C7: ¬Alive(g) ∨ ¬Killed(g)</td></tr><tr><td>6</td><td>Anyone not killed is alive</td><td>∀k ¬killed(k) → alive(k)</td><td>C8: Killed(k) ∨ Alive(k)</td></tr><tr><td>7</td><td><b>Query:</b> John likes peanuts</td><td>likes(John, Peanuts)</td><td><b>Negated query C9:</b> ¬Likes(John, Peanuts)</td></tr></table></div><h4>Resolution steps</h4><ol class="st"><li>C9 and C1 with {Peanuts/x} → <b>¬Food(Peanuts)</b></li><li>¬Food(Peanuts) and C4 with {Peanuts/z} → <b>¬Eats(y, Peanuts) ∨ Killed(y)</b></li><li>with C5 Eats(Anil, Peanuts), {Anil/y} → <b>Killed(Anil)</b></li><li>Killed(Anil) and C7 with {Anil/g} → <b>¬Alive(Anil)</b></li><li>¬Alive(Anil) and C6 Alive(Anil) → <b>{ }</b> (empty clause)</li></ol><div class="box tip"><b class="bt">Conclusion</b><p>The empty clause is derived, so the negated query is false: <b>John likes peanuts is proved</b>. (Premise 5 about Harry is not needed; C8 is not used.)</p></div></div><div class="pane" data-t="code"><h3>Code</h3><div class="codewrap"><button class="cp">Copy</button><pre class="code"><code>
+import re
+from itertools import count
+
+# --------------------------------
+# Parse FOL literals and clauses
+# --------------------------------
+print("Ayush R Kallingal\n1WN24CS057")
+def parse_literal(text):
+    text = text.strip()
+    match = re.fullmatch(r'(~?)([A-Za-z_]\w*)\((.*)\)', text)
+
+    if not match:
+        raise ValueError("Invalid literal: " + text)
+
+    negated, predicate, args = match.groups()
+
+    arguments = [x.strip() for x in args.split(",")]
+    if not args.strip():
+        arguments = []
+
+    return (not bool(negated), predicate, tuple(arguments))
+
+
+def parse_clause(text):
+    return tuple(parse_literal(x) for x in text.split("|"))
+
+
+def display_literal(lit):
+    positive, predicate, args = lit
+    prefix = "" if positive else "~"
+    return prefix + predicate + "(" + ",".join(args) + ")"
+
+
+def display_clause(clause):
+    if not clause:
+        return "□"
+    return " | ".join(display_literal(x) for x in clause)
+
+
+# --------------------------------
+# Variable identification
+# --------------------------------
+
+def is_variable(term):
+    return term[0].isupper()
+
+
+# --------------------------------
+# Apply substitutions
+# --------------------------------
+
+def substitute(term, subst):
+    while term in subst:
+        term = subst[term]
+    return term
+
+
+def apply_substitution(literal, subst):
+    sign, predicate, args = literal
+
+    new_args = tuple(substitute(arg, subst) for arg in args)
+
+    return (sign, predicate, new_args)
+
+
+# --------------------------------
+# Unification algorithm
+# --------------------------------
+
+def unify_terms(a, b, subst):
+
+    a = substitute(a, subst)
+    b = substitute(b, subst)
+
+    if a == b:
+        return True
+
+    if is_variable(a):
+        subst[a] = b
+        return True
+
+    if is_variable(b):
+        subst[b] = a
+        return True
+
+    return False
+
+
+def unify_literals(lit1, lit2):
+
+    sign1, pred1, args1 = lit1
+    sign2, pred2, args2 = lit2
+
+    if sign1 == sign2:
+        return None
+
+    if pred1 != pred2 or len(args1) != len(args2):
+        return None
+
+    subst = {}
+
+    for a, b in zip(args1, args2):
+        if not unify_terms(a, b, subst):
+            return None
+
+    return subst
+
+
+# --------------------------------
+# Rename variables to avoid clashes
+# --------------------------------
+
+variable_counter = count()
+
+def standardize_apart(clause):
+
+    mapping = {}
+    prefix = "V" + str(next(variable_counter)) + "_"
+
+    new_clause = []
+
+    for sign, pred, args in clause:
+
+        new_args = []
+
+        for arg in args:
+
+            if is_variable(arg):
+
+                if arg not in mapping:
+                    mapping[arg] = prefix + arg
+
+                new_args.append(mapping[arg])
+
+            else:
+                new_args.append(arg)
+
+        new_clause.append((sign, pred, tuple(new_args)))
+
+    return tuple(new_clause)
+
+
+# --------------------------------
+# Remove duplicate literals
+# --------------------------------
+
+def simplify_clause(clause):
+
+    result = []
+
+    for literal in clause:
+        if literal not in result:
+            result.append(literal)
+
+    # Remove tautological clauses
+    for lit in result:
+        opposite = (not lit[0], lit[1], lit[2])
+
+        if opposite in result:
+            return None
+
+    return tuple(result)
+
+
+# --------------------------------
+# Resolution algorithm
+# --------------------------------
+
+def resolve(c1, c2):
+
+    c1 = standardize_apart(c1)
+    c2 = standardize_apart(c2)
+
+    resolvents = []
+
+    for i, lit1 in enumerate(c1):
+
+        for j, lit2 in enumerate(c2):
+
+            subst = unify_literals(lit1, lit2)
+
+            if subst is not None:
+
+                remaining = (
+                    list(c1[:i]) + list(c1[i+1:]) +
+                    list(c2[:j]) + list(c2[j+1:])
+                )
+
+                new_clause = tuple(
+                    apply_substitution(lit, subst)
+                    for lit in remaining
+                )
+
+                new_clause = simplify_clause(new_clause)
+
+                if new_clause is not None:
+                    resolvents.append(new_clause)
+
+    return resolvents
+
+
+# --------------------------------
+# Main resolution prover
+# --------------------------------
+
+def prove(kb, query):
+
+    clauses = [parse_clause(x) for x in kb]
+
+    # Negate the query
+    negated_query = parse_literal("~" + query)
+    clauses.append((negated_query,))
+
+    print("\nInitial Knowledge Base:")
+    for i, clause in enumerate(clauses):
+        print(f"C{i+1}: {display_clause(clause)}")
+
+    print("\nStarting Resolution...\n")
+
+    seen = {tuple([display_clause(c)]) for c in clauses}
+    step = 1
+
+    while step &lt;= 1000:
+
+        new_clauses = []
+
+        for i in range(len(clauses)):
+
+            for j in range(i + 1, len(clauses)):
+
+                resolvents = resolve(clauses[i], clauses[j])
+
+                for new_clause in resolvents:
+
+                    if not new_clause:
+                        print(f"Step {step}:")
+                        print("Resolved clauses:")
+                        print(f"  {display_clause(clauses[i])}")
+                        print(f"  {display_clause(clauses[j])}")
+                        print("  Result: □")
+                        print("\nSUCCESS: Query is PROVED!")
+                        return True
+
+                    key = tuple([display_clause(new_clause)])
+
+                    if key not in seen:
+
+                        seen.add(key)
+                        new_clauses.append(new_clause)
+
+                        print(f"Step {step}:")
+                        print(f"  {display_clause(clauses[i])}")
+                        print(f"  {display_clause(clauses[j])}")
+                        print(f"  =&gt; {display_clause(new_clause)}\n")
+
+                        step += 1
+
+                        if step &gt; 1000:
+                            break
+
+                if step &gt; 1000:
+                    break
+
+            if step &gt; 1000:
+                break
+
+        if not new_clauses:
+            print("\nFAILURE: No contradiction found.")
+            print("Query could not be proved.")
+            return False
+
+        clauses.extend(new_clauses)
+
+    print("\nResolution limit reached.")
+    print("Could not determine whether the query is provable.")
+    return False
+
+
+# --------------------------------
+# User Input
+# --------------------------------
+
+print("FIRST ORDER LOGIC - RESOLUTION THEOREM PROVER")
+
+print("\nEnter Knowledge Base clauses in CNF.")
+print("Enter one clause per line.")
+print("Use | for OR and ~ for NOT.")
+print("Use uppercase variable names and lowercase constants.")
+print("Press ENTER on an empty line to finish.\n")
+
+kb = []
+
+while True:
+    clause = input("KB: ").strip()
+
+    if clause == "":
+        break
+
+    kb.append(clause)
+
+query = input("\nEnter the query to prove: ").strip()
+
+prove(kb, query)</code></pre></div></div></div></section><section class="view" hidden="" id="p12"><div class="hero"><small>Program 12 · Adversarial search</small><h1>Alpha-Beta Pruning</h1></div><div class="tabs"><button class="on" data-t="algo">Algorithm</button><button data-t="trace">Tracing</button><button data-t="code">Code</button></div><div class="var" data-v="0"><div class="pane on" data-t="algo"><h3>Algorithm</h3><pre class="algo">function ALPHA-BETA-SEARCH(state) returns an action
+    v &lt;- MAX-VALUE(state, −∞, +∞)
+    return the action in ACTIONS(state) with value v
+
+function MAX-VALUE(state, α, β) returns a utility value
+    if TERMINAL-TEST(state) then return UTILITY(state)
+    v &lt;- −∞
+    for each a in ACTIONS(state)
+        v &lt;- MAX(v, MIN-VALUE(RESULT(s, a), α, β))
+        if v &gt;= β then return v
+        α &lt;- MAX(α, v)
+    return v
+
+function MIN-VALUE(state, α, β) returns a utility value
+    if TERMINAL-TEST(state) then return UTILITY(state)
+    v &lt;- +∞
+    for each a in ACTIONS(state)
+        v &lt;- MIN(v, MAX-VALUE(RESULT(s, a), α, β))
+        if v &lt;= α then return v
+        β &lt;- MIN(β, v)
+    return v
+
+Prune a branch as soon as α &gt;= β</pre></div><div class="pane" data-t="trace"><h3>Tracing</h3><p>Game tree of depth 4 (16 leaves, left to right: 10, 5, 7, 11, 12, 8, 9, 8, 5, 12, 11, 12, 9, 8, 7, 10). α, β are shown as each node is entered; dashed grey edges are pruned (α ≥ β).</p><div class="scroll"><svg class="svg wide" viewbox="0 0 900 360"><line class="" x1="445" x2="229" y1="44" y2="88"></line><line class="" x1="445" x2="661" y1="44" y2="88"></line><line class="" x1="229" x2="121" y1="116" y2="160"></line><line class="" x1="229" x2="337" y1="116" y2="160"></line><line class="" x1="661" x2="553" y1="116" y2="160"></line><line class="" x1="661" x2="769" y1="116" y2="160"></line><line class="" x1="121" x2="67" y1="188" y2="232"></line><line class="" x1="121" x2="175" y1="188" y2="232"></line><line class="" x1="337" x2="283" y1="188" y2="232"></line><line class="cut" x1="337" x2="391" y1="188" y2="232"></line><line class="" x1="553" x2="499" y1="188" y2="232"></line><line class="" x1="553" x2="607" y1="188" y2="232"></line><line class="" x1="769" x2="715" y1="188" y2="232"></line><line class="" x1="769" x2="823" y1="188" y2="232"></line><line class="" x1="67" x2="40" y1="260" y2="304"></line><line class="" x1="67" x2="94" y1="260" y2="304"></line><line class="" x1="175" x2="148" y1="260" y2="304"></line><line class="" x1="175" x2="202" y1="260" y2="304"></line><line class="" x1="283" x2="256" y1="260" y2="304"></line><line class="" x1="283" x2="310" y1="260" y2="304"></line><line class="cut" x1="391" x2="364" y1="260" y2="304"></line><line class="cut" x1="391" x2="418" y1="260" y2="304"></line><line class="" x1="499" x2="472" y1="260" y2="304"></line><line class="cut" x1="499" x2="526" y1="260" y2="304"></line><line class="" x1="607" x2="580" y1="260" y2="304"></line><line class="" x1="607" x2="634" y1="260" y2="304"></line><line class="" x1="715" x2="688" y1="260" y2="304"></line><line class="" x1="715" x2="742" y1="260" y2="304"></line><line class="" x1="823" x2="796" y1="260" y2="304"></line><line class="cut" x1="823" x2="850" y1="260" y2="304"></line><rect class="nd mx" height="26" rx="3" width="30" x="430" y="17"></rect><text x="445" y="35">8</text><text class="ab" x="445" y="58">α=−∞ β=∞</text><circle class="nd mn" cx="229" cy="102" r="14"></circle><text x="229" y="107">7</text><text class="ab" x="229" y="130">α=−∞ β=∞</text><circle class="nd mn" cx="661" cy="102" r="14"></circle><text x="661" y="107">8</text><text class="ab" x="661" y="130">α=7 β=∞</text><rect class="nd mx" height="26" rx="3" width="30" x="106" y="161"></rect><text x="121" y="179">7</text><text class="ab" x="121" y="202">α=−∞ β=∞</text><rect class="nd mx" height="26" rx="3" width="30" x="322" y="161"></rect><text x="337" y="179">8</text><text class="ab" x="337" y="202">α=−∞ β=7</text><rect class="nd mx" height="26" rx="3" width="30" x="538" y="161"></rect><text x="553" y="179">11</text><text class="ab" x="553" y="202">α=7 β=∞</text><rect class="nd mx" height="26" rx="3" width="30" x="754" y="161"></rect><text x="769" y="179">8</text><text class="ab" x="769" y="202">α=7 β=11</text><circle class="nd mn" cx="67" cy="246" r="14"></circle><text x="67" y="251">5</text><text class="ab" x="67" y="274">α=−∞ β=∞</text><circle class="nd mn" cx="175" cy="246" r="14"></circle><text x="175" y="251">7</text><text class="ab" x="175" y="274">α=5 β=∞</text><circle class="nd mn" cx="283" cy="246" r="14"></circle><text x="283" y="251">8</text><text class="ab" x="283" y="274">α=−∞ β=7</text><circle class="nd mn" cx="499" cy="246" r="14"></circle><text x="499" y="251">5</text><text class="ab" x="499" y="274">α=7 β=∞</text><circle class="nd mn" cx="607" cy="246" r="14"></circle><text x="607" y="251">11</text><text class="ab" x="607" y="274">α=7 β=∞</text><circle class="nd mn" cx="715" cy="246" r="14"></circle><text x="715" y="251">8</text><text class="ab" x="715" y="274">α=7 β=11</text><circle class="nd mn" cx="823" cy="246" r="14"></circle><text x="823" y="251">7</text><text class="ab" x="823" y="274">α=8 β=11</text><rect class="nd lf" height="22" rx="3" width="28" x="26" y="307"></rect><text x="40" y="323">10</text><rect class="nd lf" height="22" rx="3" width="28" x="80" y="307"></rect><text x="94" y="323">5</text><rect class="nd lf" height="22" rx="3" width="28" x="134" y="307"></rect><text x="148" y="323">7</text><rect class="nd lf" height="22" rx="3" width="28" x="188" y="307"></rect><text x="202" y="323">11</text><rect class="nd lf" height="22" rx="3" width="28" x="242" y="307"></rect><text x="256" y="323">12</text><rect class="nd lf" height="22" rx="3" width="28" x="296" y="307"></rect><text x="310" y="323">8</text><rect class="nd lf" height="22" rx="3" width="28" x="458" y="307"></rect><text x="472" y="323">5</text><rect class="nd lf" height="22" rx="3" width="28" x="566" y="307"></rect><text x="580" y="323">11</text><rect class="nd lf" height="22" rx="3" width="28" x="620" y="307"></rect><text x="634" y="323">12</text><rect class="nd lf" height="22" rx="3" width="28" x="674" y="307"></rect><text x="688" y="323">9</text><rect class="nd lf" height="22" rx="3" width="28" x="728" y="307"></rect><text x="742" y="323">8</text><rect class="nd lf" height="22" rx="3" width="28" x="782" y="307"></rect><text x="796" y="323">7</text><text class="lv" x="6" y="34">MAX</text><text class="lv" x="6" y="106">MIN</text><text class="lv" x="6" y="178">MAX</text><text class="lv" x="6" y="250">MIN</text><text class="lv" x="6" y="322">leaf</text></svg></div><div class="box tip"><b class="bt">Result</b><p>Root value = <b>8</b>. Pruned: the second MIN child of the second MAX node under the left MIN, and the last leaf of the MIN nodes (5, 12) and (7, 10) on the right.</p></div></div><div class="pane" data-t="code"><h3>Code</h3><div class="codewrap"><button class="cp">Copy</button><pre class="code"><code>import math
+import matplotlib.pyplot as plt
+import networkx as nx
+
+# ============================================================
+# ALPHA-BETA PRUNING : GAME TREE + VISUALIZATION
+# ============================================================
+
+# ---------------------- GAME TREE ----------------------------
+print("Ayush R Kallingal\n1WN24CS057")
+tree = {
+    "name": "A", "type": "MAX", "children": [
+        {
+            "name": "B", "type": "MIN", "children": [
+                {
+                    "name": "D", "type": "MAX", "children": [
+                        {"name": "H", "value": 10},
+                        {"name": "I", "value": 9}
+                    ]
+                },
+                {
+                    "name": "E", "type": "MAX", "children": [
+                        {"name": "J", "value": 14},
+                        {"name": "K", "value": 18}
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "C", "type": "MIN", "children": [
+                {
+                    "name": "F", "type": "MAX", "children": [
+                        {"name": "L", "value": 5},
+                        {"name": "M", "value": 4}
+                    ]
+                },
+                {
+                    "name": "G", "type": "MAX", "children": [
+                        {"name": "N", "value": 50},
+                        {"name": "O", "value": 3}
+                    ]
+                }
+            ]
+        }
+    ]
+}
+
+
+# ---------------------- ALPHA-BETA ---------------------------
+
+visited = set()
+pruned = set()
+pruned_edges = set()
+
+
+def mark_pruned(node, parent=None):
+    """Mark a node and its entire subtree as pruned."""
+
+    pruned.add(node["name"])
+
+    if parent:
+        pruned_edges.add((parent, node["name"]))
+
+    for child in node.get("children", []):
+        mark_pruned(child, node["name"])
+
+
+def alpha_beta(node, alpha, beta, maximizing):
+    """Perform Alpha-Beta Pruning recursively."""
+
+    name = node["name"]
+    visited.add(name)
+
+    # Terminal node
+    if "value" in node:
+        return node["value"]
+
+    value = -math.inf if maximizing else math.inf
+
+    for i, child in enumerate(node["children"]):
+
+        result = alpha_beta(child, alpha, beta, not maximizing)
+
+        if maximizing:
+            value = max(value, result)
+            alpha = max(alpha, value)
+
+        else:
+            value = min(value, result)
+            beta = min(beta, value)
+
+        # Store evaluated value
+        node["value"] = value
+        node["alpha"] = alpha
+        node["beta"] = beta
+
+        # Pruning condition
+        if alpha &gt;= beta:
+
+            # Mark all remaining children as pruned
+            for remaining in node["children"][i + 1:]:
+                mark_pruned(remaining, name)
+
+            break
+
+    return value
+
+
+# ---------------------- EXECUTION ----------------------------
+
+optimal_value = alpha_beta(
+    tree,
+    -math.inf,
+    math.inf,
+    True
+)
+
+print("\n========== ALPHA-BETA PRUNING ==========")
+print("Optimal Value:", optimal_value)
+print("Visited Nodes:", sorted(visited))
+print("Pruned Nodes :", sorted(pruned))
+
+
+# ---------------------- TREE LAYOUT --------------------------
+
+G = nx.DiGraph()
+
+
+def build_graph(node, parent=None):
+    name = node["name"]
+
+    G.add_node(name, data=node)
+
+    if parent:
+        G.add_edge(parent, name)
+
+    for child in node.get("children", []):
+        build_graph(child, name)
+
+
+build_graph(tree)
+
+
+# Assign x-position based on leaf positions
+pos = {}
+leaf_counter = [0]
+
+
+def calculate_positions(node, depth=0):
+    name = node["name"]
+    children = node.get("children", [])
+
+    if not children:
+        x = leaf_counter[0]
+        leaf_counter[0] += 1
+
+    else:
+        child_positions = []
+
+        for child in children:
+            calculate_positions(child, depth + 1)
+            child_positions.append(pos[child["name"]][0])
+
+        x = sum(child_positions) / len(child_positions)
+
+    pos[name] = (x, -depth)
+
+
+calculate_positions(tree)
+
+
+# ---------------------- VISUALIZATION -----------------------
+
+plt.figure(figsize=(16, 9))
+
+# Node colors
+colors = []
+
+for node in G.nodes:
+    data = G.nodes[node]["data"]
+
+    if node in pruned:
+        colors.append("lightgray")
+
+    elif "value" in data and "children" not in data:
+        colors.append("gold")
+
+    elif data.get("type") == "MAX":
+        colors.append("skyblue")
+
+    else:
+        colors.append("lightgreen")
+
+
+# Normal edges
+normal_edges = [
+    edge for edge in G.edges
+    if edge not in pruned_edges
+]
+
+nx.draw_networkx_edges(
+    G, pos,
+    edgelist=normal_edges,
+    edge_color="black",
+    width=2
+)
+
+# Pruned edges
+nx.draw_networkx_edges(
+    G, pos,
+    edgelist=list(pruned_edges),
+    edge_color="red",
+    style="dashed",
+    width=2.5
+)
+
+# Nodes
+nx.draw_networkx_nodes(
+    G, pos,
+    node_color=colors,
+    node_size=2600,
+    edgecolors="black"
+)
+
+# Labels
+labels = {}
+
+for node in G.nodes:
+    data = G.nodes[node]["data"]
+
+    if node in pruned:
+        labels[node] = f"{node}\nPRUNED"
+
+    elif "value" in data and "children" not in data:
+        labels[node] = f"{node}\n{data['value']}"
+
+    else:
+        labels[node] = (
+            f"{node} ({data['type']})\n"
+            f"Value = {data['value']}\n"
+            f"α = {data['alpha']}\n"
+            f"β = {data['beta']}"
+        )
+
+nx.draw_networkx_labels(
+    G, pos,
+    labels=labels,
+    font_size=9,
+    font_weight="bold"
+)
+
+# Title
+plt.title(
+    f"Alpha-Beta Pruning Game Tree\nOptimal Value = {optimal_value}",
+    fontsize=18,
+    fontweight="bold"
+)
+
+plt.text(
+    0.01, 0.97,
+    "MAX = Blue | MIN = Green | Leaf = Yellow | Pruned = Grey\nAyush R Kallingal | 1WN24CS057",
+    transform=plt.gca().transAxes,
+    fontsize=11
+)
+
+plt.axis("off")
+plt.tight_layout()
+plt.show()</code></pre></div></div></div></section></main><script>(function(){
+var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+var root=document.documentElement;
+try{var t=localStorage.getItem('aihub-theme');if(t)root.dataset.theme=t;}catch(e){}
+function th(){var d=root.dataset.theme==='dark';$('#th').textContent=d?'☀':'☾'}th();
+$('#th').onclick=function(){var d=root.dataset.theme==='dark'?'light':'dark';root.dataset.theme=d;try{localStorage.setItem('aihub-theme',d)}catch(e){}th()};
+function menu(o){$('#side').classList.toggle('open',o);$('#sc').classList.toggle('open',o)}
+$('#mb').onclick=function(){menu(!$('#side').classList.contains('open'))};$('#sc').onclick=function(){menu(false)};
+function show(){
+  var id=(location.hash||'#home').slice(1);if(!document.getElementById(id)||!/^(home|p\d+)$/.test(id))id='home';
+  $$('.view').forEach(function(v){v.hidden=v.id!==id});
+  $$('.side a').forEach(function(a){a.classList.toggle('on',a.dataset.id===id)});
+  var v=document.getElementById(id);setTab(v,'algo');setVar(v,0);window.scrollTo(0,0);menu(false);
+}
+function setTab(v,t){$$('.tabs button',v).forEach(function(b){b.classList.toggle('on',b.dataset.t===t)});$$('.pane',v).forEach(function(p){p.classList.toggle('on',p.dataset.t===t)})}
+function setVar(v,k){$$('.pills button',v).forEach(function(b){b.classList.toggle('on',+b.dataset.v===k)});$$('.var',v).forEach(function(x){x.hidden=+x.dataset.v!==k})}
+$$('.view').forEach(function(v){
+  $$('.tabs button',v).forEach(function(b){b.onclick=function(){setTab(v,b.dataset.t)}});
+  $$('.pills button',v).forEach(function(b){b.onclick=function(){setVar(v,+b.dataset.v)}});
+  $$('.cp',v).forEach(function(b){b.onclick=function(){var txt=$('code',b.parentNode).textContent;
+    function ok(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1400)}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(ok,fb)}else fb();
+    function fb(){var a=document.createElement('textarea');a.value=txt;document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(e){}a.remove()}}});
+});
+$('#q').oninput=function(){var q=this.value.toLowerCase();$$('.side a').forEach(function(a){a.style.display=a.textContent.toLowerCase().indexOf(q)<0?'none':''});$$('.ng').forEach(function(g){var n=g.nextElementSibling,any=false;while(n&&n.tagName==='A'){if(n.style.display!=='none')any=true;n=n.nextElementSibling}g.style.display=any?'':'none'})};
+window.addEventListener('hashchange',show);show();
+})();
+</script></body></html>
